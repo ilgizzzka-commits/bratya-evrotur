@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Братский евротур</title>
+<meta name="description" content="Уфа → Москва → Калининград → Питер → Уфа, 11–17 декабря 2026: план по дням, районы для квартир на карте, развлечения, дорога и бюджет на троих братьев.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Rubik:ital,wght@0,800;0,900;1,800;1,900&display=swap">
+<style>
+:root{
+  --bg:#FFF8F1; --fg:#2A2140; --muted:#6E6787; --line:#F1E3D6; --card:#ffffff; --night:#2A2140; --night-2:#3A2D57; --snow:#FFF0E5;
+  --acc:#F2643C; --acc-ink:#C2410C; --pine:#1C8C7E; --sun:#FFB547; --sky:#3E7CB1; --plum:#7A3655;
+  --warn-bg:#FFF4D6; --warn-ink:#8A5A0C; --red:#E5484D; --ok-bg:#E3F5F0; --ok-ink:#11695E;
+  --display:"Nunito","Segoe UI Rounded","Segoe UI",Arial,sans-serif; --body:"Nunito","Segoe UI",Arial,sans-serif; --hand:"Caveat","Segoe Print",cursive;
+  --shadow:0 8px 24px rgba(60,30,80,.09); --shadow-lg:0 18px 44px rgba(42,33,64,.18);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#171327; --fg:#F4EFFF; --muted:#B1A8CC; --line:#2E2747; --card:#211B37; --night:#120E22; --night-2:#2A2245; --snow:#2A2245;
+  --acc:#FF7A55; --acc-ink:#FFA483; --pine:#3CC2AE; --sun:#FFC56B; --warn-bg:#2E2614; --warn-ink:#F0C468; --ok-bg:#12302B; --ok-ink:#7FE0CF;
+  --shadow:0 8px 24px rgba(0,0,0,.35); --shadow-lg:0 18px 44px rgba(0,0,0,.45); color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#171327; --fg:#F4EFFF; --muted:#B1A8CC; --line:#2E2747; --card:#211B37; --night:#120E22; --night-2:#2A2245; --snow:#2A2245;
+  --acc:#FF7A55; --acc-ink:#FFA483; --pine:#3CC2AE; --sun:#FFC56B; --warn-bg:#2E2614; --warn-ink:#F0C468; --ok-bg:#12302B; --ok-ink:#7FE0CF;
+  --shadow:0 8px 24px rgba(0,0,0,.35); --shadow-lg:0 18px 44px rgba(0,0,0,.45); color-scheme:dark }
+*{box-sizing:border-box}
+html{scroll-padding-top:70px}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16.5px;line-height:1.5;margin:0;-webkit-text-size-adjust:100%}
+h1,h2,h3,h4{font-family:var(--display);font-weight:900;letter-spacing:-.01em;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.5rem,4vw,2.2rem)} h3{font-size:1.08rem} p{margin:0}
+a{color:var(--acc-ink)}
+button{font:inherit;color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-family:var(--hand);font-size:1.45rem;font-weight:700;color:var(--acc);line-height:1.1}
+.eyebrow.sec{margin-top:34px;margin-bottom:4px}
+.pline{color:var(--muted);font-size:1.02rem;line-height:1.6;max-width:72ch}
+svg.i{width:18px;height:18px;flex:0 0 18px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:#2A2140;color:#fff;isolation:isolate}
+.hero .hbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.04);transition:opacity 1.8s ease;z-index:0}
+.hero .hbg.on{opacity:1;animation:kb 16s ease-out forwards}
+@keyframes kb{to{transform:scale(1.13)}}
+@media (prefers-reduced-motion:reduce){.hero .hbg.on{animation:none}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(42,33,64,.3) 0%,rgba(42,33,64,.55) 45%,rgba(42,33,64,.9) 100%),linear-gradient(100deg,rgba(242,100,60,.42) 0%,rgba(255,181,71,.12) 45%,rgba(62,124,177,0) 75%)}
+.hero .wrap{position:relative;z-index:2;padding-block:52px 70px;display:grid;gap:20px}
+.hero .eyebrow{color:#FFE1CF;font-size:1.45rem}
+.hero h1{font-size:clamp(2.6rem,9vw,5.4rem);line-height:1;text-shadow:0 6px 30px rgba(20,10,40,.35)}
+.hero .hand{font-family:var(--hand);font-size:clamp(1.6rem,4.6vw,2.3rem);color:#FFD27A;line-height:1.1;margin-top:6px;transform:rotate(-1.5deg);transform-origin:left}
+.hero .sub{color:#F7F1FF;font-size:1.08rem;max-width:60ch;margin-top:12px;text-shadow:0 2px 12px rgba(20,10,40,.4)}
+.stats{display:flex;flex-wrap:wrap;gap:10px}
+.stat{display:flex;align-items:center;gap:8px;border-radius:999px;padding:8px 14px 8px 10px;font-size:.88rem;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.26);color:#F7F1FF;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-weight:600}
+.stat svg{width:18px;height:18px;color:#FFD27A}
+.stat b{color:#fff;font-weight:900;font-size:.98rem}
+.hero .wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:56px;z-index:3;display:block}
+.hero .wave path{fill:var(--bg)}
+.strip{display:flex;gap:18px;overflow-x:auto;padding:16px 8px 26px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.tile{flex:0 0 168px;scroll-snap-align:start;background:#fff;color:#2A2140;border:0;border-radius:6px;padding:8px 8px 12px;box-shadow:0 12px 26px rgba(20,10,40,.38);transform:rotate(var(--r,-1.5deg));transition:transform .25s ease;cursor:pointer;text-align:left}
+.tile:nth-child(even){--r:1.6deg}.tile:nth-child(3n){--r:-.6deg}
+.tile:hover{transform:rotate(0) translateY(-5px)}
+.tile img{width:100%;height:118px;object-fit:cover;display:block;border-radius:3px;background:#eee}
+.tile .n{font-family:var(--hand);font-size:1.15rem;font-weight:700;color:var(--acc);line-height:1;margin-top:8px;display:block}
+.tile .t{font-weight:900;font-size:.92rem;margin-top:3px;display:block;line-height:1.2}
+.tile .d{color:#6E6787;font-size:.74rem;display:block}
+.tile[aria-selected="true"]{outline:3px solid var(--sun);outline-offset:3px;transform:rotate(0) translateY(-3px)}
+
+/* route map */
+.mapsec .wrap{padding-block:8px 12px}
+.mapsec .eyebrow{margin-bottom:8px}
+.mapwrap{position:relative;border-radius:22px;overflow:hidden;background:#EDE6DD;box-shadow:var(--shadow-lg);max-width:100%}
+.mapwrap>img{width:100%;height:100%;display:block;user-select:none;-webkit-user-drag:none}
+.mapwrap svg.ov{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pins{position:absolute;inset:0}
+.pin{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:5px;border:0;padding:0;background:none;cursor:pointer;z-index:2}
+.pin b{display:grid;place-items:center;min-width:26px;height:26px;padding:0 6px;border-radius:999px;background:var(--acc);color:#fff;font:900 .78rem var(--body);box-shadow:0 2px 8px rgba(42,33,64,.35);border:2px solid #fff}
+.pin span{font:800 .76rem var(--body);color:#2A2140;white-space:nowrap;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 5px #fff,0 0 7px #fff}
+.pin.pt b{background:#fff;color:#2A2140;border-color:#2A2140;min-width:24px;height:24px;font-size:.8rem}
+.pin.flat b{background:var(--pine);min-width:32px;height:32px;font-size:1rem}
+.pin.flat span{color:var(--pine);font-size:.86rem}
+.pin.city b{background:var(--plum);min-width:16px;height:16px;padding:0}
+.pin.city span{font-size:.95rem;background:rgba(255,255,255,.93);padding:2px 8px;border-radius:10px;box-shadow:0 1px 5px rgba(42,33,64,.22);text-shadow:none;line-height:1.15}
+.pin.city em{display:block;font-style:normal;font:700 .72rem var(--body);color:var(--acc-ink)}
+.pin.dist b{background:rgba(255,255,255,.95);color:var(--fg);border:3px solid currentColor;min-width:30px;height:30px;font-size:.9rem}
+.pin.sel b{transform:scale(1.25);box-shadow:0 0 0 4px rgba(242,100,60,.35)}
+.pin.stl b{min-width:20px;height:20px;padding:0 3px;font-size:.66rem;background:#fff;border-color:#E5484D}
+.pin.stl span{color:#B42318;font-size:.72rem}
+.pin.dead b{border-color:#8A8299;color:#8A8299}.pin.dead span{color:#6E6787}
+.pin span{position:absolute;left:100%;top:50%;transform:translateY(-50%);margin-left:5px;text-align:left}
+.pin.l span{left:auto;right:100%;margin:0 5px 0 0;text-align:right}
+.pin.below span{left:50%;top:100%;transform:translateX(-50%);margin:3px 0 0;text-align:center}
+.mapwrap.compact .pin:not(.flat):not(.city):not(.sel) span{display:none}
+.mtools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.mbtn{display:inline-flex;align-items:center;gap:6px;border:0;background:var(--card);box-shadow:var(--shadow);color:var(--fg);font:700 .82rem var(--body);padding:7px 12px;border-radius:999px;cursor:pointer;text-decoration:none}
+.mbtn svg{width:16px;height:16px;color:var(--acc)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:.84rem;color:var(--muted)}
+.legend i{display:inline-block;vertical-align:middle;margin-right:6px}
+.legend .sw{width:18px;height:12px;border-radius:3px}
+.legend .ln{width:22px;height:4px;border-radius:2px;background:var(--acc)}
+.mapfull{position:fixed;inset:0;z-index:60;background:rgba(20,14,36,.96);display:none;overflow:auto;-webkit-overflow-scrolling:touch}
+.mapfull.on{display:block}
+.mapfull .inner{padding:60px 12px 24px;width:max-content;margin:0 auto}
+.mapfull .mapwrap{border-radius:12px}
+.mapfull .x{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:calc(12px + env(safe-area-inset-right,0px));z-index:61;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font:700 1.3rem var(--body);cursor:pointer}
+
+/* tabs */
+.tabs{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:8px;scrollbar-width:none}
+.tabs .wrap::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;background:transparent;border:1px solid transparent;color:var(--muted);font:700 .92rem var(--body);padding:8px 14px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.tab svg{width:16px;height:16px}
+.tab:hover{color:var(--fg)}
+.tab[aria-selected="true"]{background:var(--acc);color:#fff;box-shadow:0 6px 16px rgba(242,100,60,.35)}
+.panel{display:none}.panel.on{display:block}
+section.block .wrap{padding-block:26px 30px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 16px}
+.chips button{background:var(--card);border:0;box-shadow:var(--shadow);color:var(--muted);font:800 .9rem var(--body);padding:8px 16px;border-radius:999px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.chips.small button{font-size:.8rem;padding:6px 12px}
+
+/* days */
+.dsel{position:sticky;top:calc(env(safe-area-inset-top,0px) + 55px);z-index:8;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:12px 0;margin-bottom:14px;scrollbar-width:none}
+.dsel::-webkit-scrollbar{display:none}
+.dsel button{flex:0 0 auto;background:var(--card);border:0;box-shadow:var(--shadow);color:var(--fg);font:700 .84rem var(--body);padding:8px 14px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.dsel button b{font-weight:900;color:var(--acc);margin-right:4px}
+.dsel button span{color:var(--muted)}
+.dsel button[aria-pressed="true"]{background:var(--acc);color:#fff;box-shadow:0 8px 18px rgba(242,100,60,.35)}
+.dsel button[aria-pressed="true"] b,.dsel button[aria-pressed="true"] span{color:#fff}
+@media(max-width:640px){.dsel button span{display:none}}
+@media(min-width:960px){.dsel{flex-wrap:wrap;overflow:visible}}
+.phead{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:space-between;margin-bottom:12px}
+.phead h2{font-size:clamp(1.8rem,5.5vw,2.8rem);line-height:1.05}
+.phead .meta{font-weight:700;color:var(--muted);font-size:.88rem}
+.cityb{display:inline-block;font:800 .74rem var(--body);letter-spacing:.04em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:8px;color:#fff}
+.c-msk{background:#C2410C}.c-kgd{background:#1C8C7E}.c-spb{background:#3E7CB1}
+
+/* slider */
+.sl{position:relative;border-radius:24px;overflow:hidden;background:var(--snow);aspect-ratio:16/9;max-width:100%;touch-action:pan-y}
+.sl.big{aspect-ratio:16/8;box-shadow:var(--shadow-lg)}
+@media(max-width:640px){.sl.big{aspect-ratio:4/3}}
+.sl .fr{position:absolute;inset:0;display:flex;transition:transform .35s ease}
+.sl .fr img{width:100%;height:100%;object-fit:cover;flex:0 0 100%;display:block;cursor:zoom-in;background:var(--snow)}
+.sl .ar{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:0;background:rgba(42,33,64,.55);color:#fff;cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(4px);z-index:2}
+.sl .ar.l{left:10px}.sl .ar.r{right:10px}
+.sl .ar svg{width:18px;height:18px}
+.sl .dots{position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:center;gap:5px;pointer-events:none}
+.sl .dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55)}
+.sl .dots i.on{background:#fff;width:16px;border-radius:3px}
+.sl .empty{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-weight:700}
+@media (prefers-reduced-motion:reduce){.sl .fr{transition:none}}
+.icons{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ic{display:inline-flex;align-items:center;gap:8px;background:var(--snow);border-radius:999px;padding:7px 12px 7px 9px;font-size:.86rem;font-weight:600}
+.ic svg{width:18px;height:18px;color:var(--acc);flex:0 0 18px}
+.wxline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;font-size:.85rem;color:var(--muted)}
+.wxb{display:inline-flex;align-items:center;gap:6px;background:var(--card);box-shadow:var(--shadow);border-radius:999px;padding:5px 11px;font:700 .82rem var(--body);color:var(--fg)}
+.wxb svg{width:15px;height:15px;color:var(--acc)}
+.light{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;font:700 .74rem var(--body);color:var(--muted);flex:1 1 220px;min-width:200px}
+.light .bar2{height:6px;border-radius:3px;background:#2A2140;opacity:.85;overflow:hidden;position:relative}
+.light .bar2 i{position:absolute;top:0;bottom:0;background:linear-gradient(90deg,#f0c468,var(--acc))}
+.now{background:linear-gradient(135deg,#FFE6D6 0%,#FFF3DC 100%);color:#2A2140;border-radius:26px;padding:20px 22px;margin-top:18px}
+.now h3{font-size:1.3rem;display:flex;align-items:center;gap:8px}
+.now h3 svg{color:var(--acc)}
+.plan{display:grid;margin-top:8px}
+.plan div{display:grid;grid-template-columns:58px 1fr;gap:10px;padding:8px 0;border-top:1px dashed #F3D3BF;font-size:.95rem}
+.plan div:first-child{border-top:0}
+.plan div span{color:#F2643C;font-weight:900;font-size:.92rem}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .now{background:linear-gradient(135deg,#2A2245,#3A2D57);color:var(--fg)}:root:not([data-theme="light"]) .now h3{color:var(--fg)}:root:not([data-theme="light"]) .plan div{border-top-color:#54477A}}
+:root[data-theme="dark"] .now{background:linear-gradient(135deg,#2A2245,#3A2D57);color:var(--fg)}
+.grid{display:grid;gap:14px}
+@media(min-width:720px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+.bingo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:640px}
+.bingo button{aspect-ratio:1.5/1;border:2px dashed #F3B89F;border-radius:16px;background:var(--card);color:var(--fg);font:700 .86rem var(--body);padding:8px;cursor:pointer;line-height:1.2;box-shadow:var(--shadow)}
+.bingo button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.bingo button[aria-pressed="true"]::before{content:"✓ "}
+@media(max-width:520px){.bingo button{font-size:.76rem;aspect-ratio:1/1}}
+.ec .b .bfun,.bfun{display:block;grid-template-columns:none;border-top:0;background:var(--ok-bg);color:var(--ok-ink);border-radius:14px;padding:9px 12px;font-size:.88rem}
+.vcard{background:var(--card);border-radius:20px;padding:16px;min-width:0;box-shadow:var(--shadow)}
+.vcard h3{margin-bottom:6px;display:flex;align-items:center;gap:8px;font-size:1rem}
+.vcard h3 svg{width:18px;height:18px;color:var(--acc)}
+.vcard p{color:var(--muted);font-size:.93rem}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:18px;padding:12px 16px;font-size:.93rem;margin-top:14px}
+.note.ok{background:var(--ok-bg);color:var(--ok-ink)}
+.pnav{display:flex;gap:10px;margin-top:20px}
+.pnav button{flex:1;background:var(--card);border:0;box-shadow:var(--shadow);border-radius:16px;padding:12px 14px;cursor:pointer;text-align:left;display:flex;align-items:center;gap:10px;justify-content:space-between;min-width:0}
+.pnav button:disabled{opacity:.4;cursor:default}
+.pnav b{font-weight:900;font-size:.95rem;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pnav small{color:var(--muted);font-weight:700}
+.pnav svg{width:18px;height:18px;color:var(--acc);flex:0 0 18px}
+
+/* cards */
+.cards{display:grid;gap:16px}
+@media(min-width:640px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.cards{grid-template-columns:repeat(3,1fr)}}
+.ec{background:var(--card);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0;position:relative;scroll-margin-top:120px}
+.ec .sl{border-radius:0;aspect-ratio:3/2}
+.ec .b{padding:12px 15px 15px;display:grid;gap:7px}
+.ec h4{font-size:1.06rem;line-height:1.2}
+.ec .row{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.price{font-weight:900;color:var(--acc-ink);font-size:.92rem;white-space:nowrap}
+.ec .meta2{display:flex;flex-direction:column;gap:3px;font-size:.84rem;color:var(--muted);font-weight:600}
+.ec .meta2 span{display:flex;gap:6px;align-items:flex-start}
+.ec .meta2 svg{width:15px;height:15px;color:var(--acc);flex:0 0 15px;margin-top:2px}
+.ec p{color:var(--muted);font-size:.9rem}
+.ec .who{font-family:var(--hand);font-size:1.25rem;font-weight:700;color:var(--plum);line-height:1.1}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ec .who{color:#F3A6C4}}
+.ec .num{position:absolute;left:10px;top:10px;z-index:3;display:grid;place-items:center;min-width:28px;height:28px;padding:0 7px;border-radius:999px;background:#fff;color:#2A2140;font:900 .82rem var(--body);box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.badges{position:absolute;right:10px;top:10px;z-index:3;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.bdg{font:800 .7rem var(--body);letter-spacing:.03em;padding:4px 9px;border-radius:999px;color:#fff;background:var(--acc)}
+.t0{background:var(--pine)}.t1{background:var(--sky)}.t2{background:var(--plum)}
+.bdg.top{background:var(--sun);color:#2A2140}
+.ec.hl{box-shadow:0 0 0 3px var(--acc),var(--shadow-lg)}
+.go{font:800 .8rem var(--body);text-decoration:none;color:var(--acc-ink)}
+.tone-live{background:var(--pine)}.tone-top{background:var(--acc)}.tone-ok{background:var(--sky)}.tone-no{background:#8A8299}
+.pm{display:grid;gap:5px;font-size:.9rem}
+.pm div{display:flex;gap:8px}
+.pm b{flex:0 0 auto;font-weight:900}
+.pm .p b{color:var(--pine)}.pm .m b{color:var(--red)}
+.fd{background:var(--card);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);min-width:0}
+.fd .sl{border-radius:0;aspect-ratio:4/3}
+.fd .sl .dots{display:none}
+.fd .b{padding:10px 13px 13px;display:grid;gap:3px}
+.fd b{font-weight:900;font-size:.98rem}
+.fd .c{font-size:.8rem;color:var(--muted);font-weight:700}
+.fd p{color:var(--muted);font-size:.86rem}
+.food{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:720px){.food{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:980px){.food{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:420px){.food{grid-template-columns:1fr}}
+
+/* road */
+.leg{background:var(--card);border-radius:22px;box-shadow:var(--shadow);padding:16px 16px 10px;margin-top:14px}
+.leg .lh{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
+.leg h3{font-size:1.15rem}
+.leg .st{font:800 .74rem var(--body);padding:4px 10px;border-radius:999px;background:var(--warn-bg);color:var(--warn-ink)}
+.leg .st.done{background:var(--ok-bg);color:var(--ok-ink)}
+.opt{display:grid;grid-template-columns:minmax(150px,1.1fr) minmax(120px,1fr) minmax(130px,1.1fr) 2fr;gap:4px 14px;padding:10px 6px;border-top:1px dashed var(--line);font-size:.9rem;align-items:baseline}
+.opt b{font-weight:900}
+.opt .pr{font-weight:800;color:var(--acc-ink)}
+.opt .nt{color:var(--muted)}
+.opt.best{background:var(--snow);border-radius:12px;border-top-color:transparent}
+.opt.best b::after{content:" ★ наш выбор";color:var(--acc);font-size:.78rem}
+@media(max-width:720px){.opt{grid-template-columns:1fr 1fr}.opt .nt{grid-column:1/-1}}
+.check{display:grid;gap:6px}
+@media(min-width:720px){.check{grid-template-columns:1fr 1fr}}
+.check label{display:flex;gap:10px;align-items:flex-start;background:var(--card);box-shadow:var(--shadow);border-radius:14px;padding:10px 12px;cursor:pointer;font-size:.93rem}
+.check input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--acc);flex:0 0 20px}
+.check input:checked+span{color:var(--muted);text-decoration:line-through}
+
+/* budget */
+.bgrid{display:grid;gap:16px}
+@media(min-width:900px){.bgrid{grid-template-columns:1.3fr 1fr;align-items:start}}
+.bbox{background:var(--card);border-radius:22px;box-shadow:var(--shadow);padding:16px}
+.bbox h3{margin-bottom:8px}
+.brow{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:8px 0;border-top:1px dashed var(--line);font-size:.93rem}
+.brow:first-of-type{border-top:0}
+.brow small{display:block;color:var(--muted);font-size:.8rem}
+.brow select{font:700 .85rem var(--body);padding:6px 8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);max-width:190px}
+.brow .v{font-weight:900;white-space:nowrap}
+.bfun{display:grid;gap:4px}
+@media(min-width:600px){.bfun{grid-template-columns:1fr 1fr}}
+.bfun label{display:flex;gap:8px;align-items:center;font-size:.88rem;padding:5px 6px;border-radius:10px;cursor:pointer}
+.bfun label:hover{background:var(--snow)}
+.bfun input{width:18px;height:18px;accent-color:var(--acc);flex:0 0 18px}
+.bfun em{margin-left:auto;font-style:normal;font-weight:800;color:var(--muted);white-space:nowrap}
+.range{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;margin-top:10px;font-size:.92rem}
+.range input{grid-column:1/-1;width:100%;accent-color:var(--acc)}
+.bsum{background:linear-gradient(135deg,#2A2140 0%,#4A2B5E 60%,#7A3655 100%);color:#fff;border-radius:24px;padding:20px;position:sticky;top:80px}
+.bsum .lbl{font-family:var(--hand);font-size:1.3rem;color:#FFD27A}
+.bsum .big{font:900 clamp(2rem,6vw,2.8rem) var(--display);line-height:1.05}
+.bsum .tot3{color:#DCD5EC;font-weight:700;margin-top:2px}
+.bars{display:grid;gap:10px;margin-top:16px}
+.bar{display:grid;grid-template-columns:1fr auto;gap:5px 12px;font-size:.9rem}
+.bar .track{grid-column:1/-1;height:10px;background:rgba(255,255,255,.14);border-radius:999px;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,#F2643C,#FFB547);border-radius:999px}
+.bar .num{font-weight:800;color:#FFE1CF}
+.vs{margin-top:16px;background:rgba(255,255,255,.1);border-radius:14px;padding:10px 12px;font-size:.88rem;color:#F7F1FF}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(20,14,36,.96);z-index:70;display:none;align-items:center;justify-content:center;padding:16px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:90vh;object-fit:contain;border-radius:10px}
+.lb .x{position:absolute;top:calc(12px + env(safe-area-inset-top,0px));right:calc(12px + env(safe-area-inset-right,0px));width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font:700 1.3rem var(--body);cursor:pointer}
+.lb .ar{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;display:grid;place-items:center}
+.lb .ar svg{width:22px;height:22px}
+.lb .ar.l{left:10px}.lb .ar.r{right:10px}
+.lb .c{position:absolute;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;color:#DCD5EC;font-weight:700;font-size:.85rem}
+footer .wrap{padding-block:26px 44px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+footer .hand{font-family:var(--hand);font-size:1.8rem;color:var(--acc);margin-bottom:8px}
+@media(max-width:640px){
+  .hero .wrap{padding-block:38px 62px;gap:16px}.tile{flex-basis:148px}.tile img{height:100px}.hero .wave{height:36px}
+  .hero .eyebrow{font-size:1.15rem}.hero .sub{font-size:.98rem}.stats{gap:6px}.stat{padding:6px 11px 6px 8px;font-size:.8rem}.stat:nth-child(n+4){display:none}
+  .now{padding:16px}.plan div{grid-template-columns:50px 1fr;font-size:.92rem}
+}
+/* ===== Тема «Братья вне плана»: синий + жёлтый, жирный наклонный шрифт, наклейки ===== */
+:root{
+  --blue:#1638E6; --blue-2:#0B22A8; --blue-ink:#1430C8; --yellow:#FFE11A; --yellow-ink:#1A1A1A;
+  --bg:#F2F5FF; --fg:#10153A; --muted:#55608F; --line:#DCE3FB; --card:#FFFFFF; --snow:#E9EEFF;
+  --acc:#1638E6; --acc-ink:#1430C8; --sun:#FFE11A;
+  --display:"Rubik","Arial Black","Segoe UI",Arial,sans-serif; --hand:"Rubik","Arial Black",Arial,sans-serif;
+  --shadow:0 8px 24px rgba(16,30,120,.10); --shadow-lg:0 18px 44px rgba(16,30,120,.22);
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --blue:#2E52FF; --blue-2:#0A1680; --blue-ink:#9DB0FF; --yellow:#FFE11A; --yellow-ink:#111;
+  --bg:#0A0F33; --fg:#EEF1FF; --muted:#A3ADDA; --line:#24306B; --card:#121A4D; --snow:#18215C;
+  --acc:#7F98FF; --acc-ink:#B5C3FF; --shadow:0 8px 24px rgba(0,0,0,.4); --shadow-lg:0 18px 44px rgba(0,0,0,.5) } }
+:root[data-theme="dark"]{
+  --blue:#2E52FF; --blue-2:#0A1680; --blue-ink:#9DB0FF; --yellow:#FFE11A; --yellow-ink:#111;
+  --bg:#0A0F33; --fg:#EEF1FF; --muted:#A3ADDA; --line:#24306B; --card:#121A4D; --snow:#18215C;
+  --acc:#7F98FF; --acc-ink:#B5C3FF; --shadow:0 8px 24px rgba(0,0,0,.4); --shadow-lg:0 18px 44px rgba(0,0,0,.5) }
+
+h1,h2,h3,h4{font-style:italic;font-weight:900;letter-spacing:-.015em}
+.eyebrow{font:italic 900 1rem var(--display);letter-spacing:.01em;color:var(--yellow-ink);background:var(--yellow);display:inline-block;padding:5px 14px;transform:skewX(-10deg);box-shadow:4px 4px 0 var(--blue)}
+.eyebrow.sec{margin-top:36px;margin-bottom:10px}
+
+/* шапка */
+.hero{background:var(--blue)}
+.hero .hbg{left:38%;background-position:center 30%}
+.hero::before{background:linear-gradient(90deg,#1638E6 0%,#1638E6 34%,rgba(22,56,230,.78) 50%,rgba(22,56,230,.08) 78%),linear-gradient(180deg,rgba(11,34,168,0) 55%,rgba(11,34,168,.85) 100%)}
+.hero::after{content:"";position:absolute;z-index:1;right:-60px;bottom:120px;width:260px;height:70px;background:var(--yellow);transform:rotate(-24deg);opacity:.95;pointer-events:none}
+.hero .wrap{padding-block:34px 70px}
+.hero .tag-top{display:inline-block;font:italic 900 1.05rem var(--display);background:var(--yellow);color:#111;padding:6px 16px;transform:skewX(-12deg) rotate(-2deg);box-shadow:5px 5px 0 #0B22A8;margin-bottom:10px}
+.hero .eyebrow{background:none;box-shadow:none;transform:none;padding:0;color:var(--yellow);font-size:clamp(1rem,2.6vw,1.35rem)}
+.hero h1{font-family:var(--display);font-style:italic;font-weight:900;text-transform:uppercase;font-size:clamp(3rem,10.5vw,6.6rem);line-height:.88;letter-spacing:-.02em;text-shadow:0 6px 0 rgba(8,20,110,.45)}
+.hero h1 span{display:block}
+.hero h1 .y{color:var(--yellow);position:relative;width:max-content;max-width:100%}
+.hero h1 .y::after{content:"";position:absolute;left:4%;right:6%;bottom:-.08em;height:.09em;background:var(--yellow);border-radius:9px;transform:rotate(-2deg)}
+.hero .hand{font:italic 900 clamp(1.25rem,3.6vw,1.9rem) var(--display);color:#fff;transform:none;margin-top:16px}
+.hero .sub{color:#E8EDFF;max-width:56ch}
+.mission{position:absolute;z-index:3;right:max(16px,6%);top:clamp(200px,34vw,330px);font:italic 900 clamp(1.4rem,3.6vw,2.4rem)/.95 var(--display);text-transform:uppercase;background:var(--yellow);color:#111;padding:10px 18px;transform:rotate(-7deg);box-shadow:7px 7px 0 #0B22A8;pointer-events:none}
+.star{position:absolute;z-index:2;width:clamp(48px,7vw,84px);height:auto;color:#fff;pointer-events:none}
+@media(max-width:820px){.mission{position:relative;top:auto;right:auto;display:inline-block;margin:18px 0 0 max(16px,env(safe-area-inset-left,0px));font-size:1.3rem;transform:rotate(-4deg)}.hero .hbg{left:0}.hero::before{background:linear-gradient(180deg,rgba(22,56,230,.92) 0%,rgba(22,56,230,.82) 60%,rgba(11,34,168,.95) 100%)}.star.s2{display:none}}
+.stat{background:transparent;border:2px solid rgba(255,255,255,.85);color:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}
+.stat svg{color:var(--yellow)}
+.hero .wave path{fill:var(--bg)}
+
+/* плитки дней в шапке */
+.strip{gap:14px;padding:22px 8px 30px}
+.tile{position:relative;border-radius:10px;transform:none;box-shadow:0 10px 24px rgba(5,15,90,.45);padding:8px 8px 12px}
+.tile:hover{transform:translateY(-5px)}
+.tile .no{position:absolute;left:-6px;top:-14px;z-index:2;font:italic 900 1.7rem/1 var(--display);background:var(--yellow);color:#111;padding:4px 9px;transform:skewX(-10deg);box-shadow:3px 3px 0 #0B22A8}
+.tile .n{font:italic 900 .82rem var(--display);color:#111;background:var(--yellow);display:inline-block;padding:2px 8px;margin-top:-14px;position:relative;transform:skewX(-10deg)}
+.tile .t{font-style:italic;color:#10153A}
+.tile[aria-selected="true"]{outline:4px solid var(--yellow);outline-offset:3px;transform:translateY(-3px)}
+
+/* карта маршрута */
+.mapsec .wrap{padding-block:14px 16px}
+.mapsec #routemap{border-radius:26px;box-shadow:var(--shadow-lg);border:6px solid #fff}
+.mbtn{background:var(--yellow);color:#111;font-style:italic;font-weight:900;box-shadow:3px 3px 0 var(--blue)}
+
+/* меню */
+.tabs{background:var(--blue);border-bottom:0;box-shadow:0 6px 20px rgba(16,30,120,.25)}
+.tab{color:#fff;font:italic 800 .95rem var(--display);border-radius:0}
+.tab:hover{color:var(--yellow)}
+.tab svg{color:#fff}
+.tab[aria-selected="true"]{background:var(--yellow);color:#111;transform:skewX(-10deg);box-shadow:3px 3px 0 #0B22A8}
+.tab[aria-selected="true"] svg{color:#111}
+
+/* выбор дня и заголовок дня */
+.dsel button{border:2px solid var(--line);box-shadow:none;font-style:italic}
+.dsel button b{color:var(--blue-ink)}
+.dsel button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:#111;box-shadow:3px 3px 0 var(--blue)}
+.dsel button[aria-pressed="true"] b,.dsel button[aria-pressed="true"] span{color:#111}
+.dtop{display:flex;gap:16px;align-items:center;margin-top:6px}
+.dno{flex:0 0 auto;font:italic 900 clamp(3.4rem,10vw,5.6rem)/.9 var(--display);color:#111;background:var(--yellow);padding:6px 16px 4px 10px;transform:skewX(-10deg);box-shadow:6px 6px 0 var(--blue)}
+.dtop>div{min-width:0}
+.cityb{font-style:italic;font-weight:900;border-radius:0;transform:skewX(-10deg);background:var(--blue)!important}
+.phead h2{text-transform:none}
+
+/* карточки и детали */
+.ec,.vcard,.fd,.now,.leg{border-radius:20px}
+.ec .num,.fd .num{background:var(--yellow)!important;color:#111!important;font-style:italic}
+.price{color:var(--blue-ink)!important}
+.bdg{font-style:italic}
+.note{border-left:6px solid var(--yellow)}
+.plan div span{color:var(--blue-ink)}
+.bingo button{border-color:var(--blue)}
+.bingo button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:#111}
+a{color:var(--blue-ink)}
+.chips button[aria-pressed="true"],.presets button[aria-pressed="true"]{background:var(--blue)!important;color:#fff!important}
+.pin b{background:var(--blue)}
+.must{display:inline-block;font:italic 900 .7rem var(--display);background:var(--yellow);color:#111;padding:2px 8px;transform:skewX(-10deg);margin-left:6px;vertical-align:middle}
+.pin.city b{background:var(--yellow);border:3px solid #111;min-width:18px;height:18px}
+@media(max-width:820px){.star.s1{right:6%;top:18px;width:44px}}
+/* плитки дней: на компьютере все 7 в ряд без обрезки, на телефоне — прокрутка с запасом под номера */
+.strip{padding:22px 4px 30px 12px;scroll-padding-left:12px}
+.tile .no{left:-8px}
+@media(min-width:900px){
+  .strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;overflow:visible;padding:24px 0 30px 8px}
+  .tile{flex:none;min-width:0;padding:6px 6px 10px}
+  .tile img{height:92px}
+  .tile .no{font-size:1.35rem;padding:3px 7px;top:-14px}
+  .tile .t{font-size:.82rem}
+  .tile .n{font-size:.74rem}
+}
+
+/* фон шапки — фото братьев, неподвижное */
+.hero .hbg{left:28%;background-position:right center;background-size:cover;transform:none}
+.hero .hbg.on{animation:none}
+.hero::before{background:linear-gradient(90deg,#1638E6 0%,#1638E6 30%,rgba(22,56,230,.72) 42%,rgba(22,56,230,.12) 62%,rgba(22,56,230,0) 80%),linear-gradient(180deg,rgba(11,34,168,0) 60%,rgba(11,34,168,.88) 100%)}
+.mission{top:auto;bottom:clamp(250px,24vw,300px);right:max(16px,3%)}
+@media(max-width:820px){.hero .hbg{left:0;background-position:72% center}.hero::before{background:linear-gradient(180deg,rgba(22,56,230,.55) 0%,rgba(22,56,230,.88) 45%,rgba(11,34,168,.96) 100%)}}
+/* телефон: фото братьев полосой сверху, текст ниже */
+@media(max-width:820px){
+  .hero .hbg{inset:0 0 auto 0;height:300px;background-position:68% 30%}
+  .hero::before{background:linear-gradient(180deg,rgba(22,56,230,0) 0px,rgba(22,56,230,0) 170px,#1638E6 300px,#1638E6 70%,#0B22A8 100%)}
+  .hero .wrap{padding-top:250px}
+  .mission{position:absolute;top:24px;bottom:auto;left:16px;right:auto;margin:0;font-size:1.15rem}
+  .star.s1{top:20px;right:16px}
+}
+@media(max-width:820px){.star{display:none}}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-plane" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M2 13l3-1 4 2 4-9h3l-2 10 5 1 2-2h1l-1 4-1 1H3z"/></symbol>
+ <symbol id="i-train" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 3h12a2 2 0 012 2v10a3 3 0 01-3 3H7a3 3 0 01-3-3V5a2 2 0 012-2zM4 11h16M8 21l2-3M16 21l-2-3"/><circle cx="8" cy="14.5" r="1" fill="currentColor"/><circle cx="16" cy="14.5" r="1" fill="currentColor"/></symbol>
+ <symbol id="i-bed" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M3 18V8M3 14h18v4M21 14v-2a3 3 0 00-3-3h-7v5"/><circle cx="7" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="i-puck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 4l7 12h7M20 4l-5 9"/><ellipse cx="8" cy="18" rx="4" ry="2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="i-glass" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 3h10l-1 7a4 4 0 01-8 0zM12 14v6M8 21h8M7.5 7h9"/></symbol>
+ <symbol id="i-wallet" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 7h16a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2zM3 7V5a2 2 0 012-2h11v4M16 13h5v4h-5a2 2 0 010-4z"/></symbol>
+ <symbol id="i-view" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 20l6-10 4 6 3-4 5 8zM17 4a2 2 0 100 4 2 2 0 000-4z"/></symbol>
+ <symbol id="i-kart" viewBox="0 0 24 24"><circle cx="6" cy="17" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="17" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8.5 17h7M3 13h6l2-4h3l1 4h6M12 9V6l3-1"/></symbol>
+ <symbol id="i-gun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 1v4M12 19v4M1 12h4M19 12h4"/></symbol>
+ <symbol id="i-skate" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 3h4v8l7 2a2 2 0 012 2v1H5V3zM3 20h17a2 2 0 002-2M8 16v4M16 16v4"/></symbol>
+ <symbol id="i-ghost" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 21V10a7 7 0 0114 0v11l-2.5-2-2.5 2-2-2-2 2-2.5-2z"/><circle cx="9.5" cy="10" r="1.2" fill="currentColor"/><circle cx="14.5" cy="10" r="1.2" fill="currentColor"/></symbol>
+ <symbol id="i-bath" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 12h16v3a4 4 0 01-4 4H8a4 4 0 01-4-4zM8 21v-2M16 21v-2M9 4c0 1-1 1-1 2s1 1 1 2M13 4c0 1-1 1-1 2s1 1 1 2M17 4c0 1-1 1-1 2s1 1 1 2"/></symbol>
+ <symbol id="i-food" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 11h16a8 8 0 01-16 0zM8 7c0-1 1-1 1-2M12 7c0-1 1-1 1-2M16 7c0-1 1-1 1-2"/></symbol>
+ <symbol id="i-tank" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 15h18a3 3 0 01-3 3H6a3 3 0 01-3-3zM6 15v-3h10v3M9 12V9h5l1 3M14 10.5h8"/></symbol>
+ <symbol id="i-whale" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M2 13c2 4 6 6 11 6 5 0 8-3 8-7 0-2-1-3-2-3l-1 3H8c-2 0-4-1-6 1zM19 9c0-2 1-3 3-4-2 0-3 1-3 1"/><circle cx="7" cy="14" r="1" fill="currentColor"/></symbol>
+ <symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 16c1-2 5-2 6 0M14 10h4M14 14h3"/></symbol>
+ <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" d="M3 10h18M7 15h4"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M11 18h2"/></symbol>
+ <symbol id="i-taxi" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 16l1.5-5h11L19 16M3 16h18v3H3zM9 11V8h6v3M7 19v2M17 19v2"/></symbol>
+ <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 12l2 2 4-4"/></symbol>
+ <symbol id="i-snow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></symbol>
+ <symbol id="i-shirt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M8 3l4 3 4-3 5 4-3 3-2-1v12H8V9L6 10 3 7z"/></symbol>
+ <symbol id="i-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+ <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 22s7-7 7-13a7 7 0 10-14 0c0 6 7 13 7 13z"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="i-list" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+ <symbol id="i-home" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></symbol>
+ <symbol id="i-cake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h16v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2z"/><path d="M4 16c2 1.5 4 1.5 5.3 0s4-1.5 5.4 0 4 1.5 5.3 0"/><path d="M12 11V7"/><path d="M12 3.5c.8.9.8 1.8 0 2.5-.8-.7-.8-1.6 0-2.5z"/></g></symbol>
+ <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+ <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8.5 18H15a3 3 0 000-6H9a3 3 0 010-6h6.5"/></symbol>
+ <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M3 10h18M8 3v4M16 3v4"/></symbol>
+ <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol>
+ <symbol id="i-expand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+ <symbol id="i-link" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10 14a4 4 0 006 0l3-3a4 4 0 00-6-6l-1 1M14 10a4 4 0 00-6 0l-3 3a4 4 0 006 6l1-1"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M4 12l5 5L20 6"/></symbol>
+</svg>
+
+<header class="hero" id="top">
+  <div id="hbg"></div>
+  <svg class="star s1" style="right:30%;top:70px" viewBox="0 0 100 96" aria-hidden="true"><path d="M50 4l13 30 32 3-24 21 7 32-28-17-28 17 7-32L5 37l32-3z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/></svg><svg class="star s2" style="right:4%;top:47%" viewBox="0 0 100 96" aria-hidden="true"><path d="M50 4l13 30 32 3-24 21 7 32-28-17-28 17 7-32L5 37l32-3z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/></svg>
+  <div class="mission" aria-hidden="true">Миссия:<br>оторваться</div>
+  <div class="wrap">
+    <div>
+      <div class="tag-top">Братья вне плана</div>
+      <div class="eyebrow" id="h-eyebrow"></div>
+      <h1 id="h-title"></h1>
+      <p class="hand" id="h-hand"></p>
+      <p class="sub" id="h-sub"></p>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="strip" id="strip" role="tablist" aria-label="Дни поездки"></div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,38 C180,12 360,58 600,36 C840,14 1020,54 1240,34 C1330,26 1390,30 1440,24 L1440,60 L0,60 Z"/></svg>
+</header>
+
+<section class="mapsec"><div class="wrap"><div class="eyebrow">Наш маршрут: четыре самолёта, поезда — запасной вариант</div><div id="routemap"></div></div></section>
+
+<nav class="tabs" aria-label="Разделы"><div class="wrap" role="tablist">
+  <button class="tab" role="tab" aria-selected="true" data-tab="days"><svg><use href="#i-list"/></svg>По дням</button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="live"><svg><use href="#i-home"/></svg>Где жить</button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="fun"><svg><use href="#i-star"/></svg>Развлечения</button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="bday"><svg><use href="#i-cake"/></svg>ДР Ленара</button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="eat"><svg><use href="#i-glass"/></svg>Еда и бары</button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="road"><svg><use href="#i-route"/></svg>Дорога</button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="budget"><svg><use href="#i-wallet"/></svg>Бюджет</button>
+</div></nav>
+
+<section class="block panel on" id="days"><div class="wrap"><div class="dsel" id="dsel" role="tablist" aria-label="Дни"></div><div id="daywrap"></div></div></section>
+
+<section class="block panel" id="live"><div class="wrap">
+  <div class="eyebrow">Квартиры ищем сами — вот где</div>
+  <h2>Районы у барных и пеших улиц</h2>
+  <div class="chips" id="live-city"></div>
+  <div id="livewrap"></div>
+</div></section>
+
+<section class="block panel" id="fun"><div class="wrap">
+  <div class="eyebrow">Днём культура, вечером без культуры</div>
+  <h2>Развлечения: от бесплатных до «шикануть»</h2>
+  <p class="pline" style="margin-top:8px">Рядом с каждым — кто из братьев этого хотел по переписке. Цены — на ноябрь 2026, перед походом сверить на сайте.</p>
+  <div class="chips" id="fun-city"></div>
+  <div class="chips small" id="fun-tier"></div>
+  <div id="funwrap"></div>
+</div></section>
+
+<section class="block panel" id="bday"><div class="wrap">
+  <div class="eyebrow">16 декабря · Питер</div>
+  <h2>День рождения Ленара</h2>
+  <p class="pline" id="bday-intro" style="margin-top:8px"></p>
+  <div class="cards" id="bday-cards" style="margin-top:16px"></div>
+  <div class="eyebrow sec">Бинго на вечер: отмечайте, что случилось</div>
+  <div class="bingo" id="bingo"></div>
+  <div class="eyebrow sec">Бесплатные фишки</div>
+  <div class="grid g3" id="bday-tricks"></div>
+</div></section>
+
+<section class="block panel" id="eat"><div class="wrap">
+  <div class="eyebrow">Пить будем в КБ… или всё-таки тут</div>
+  <h2>Еда, рюмочные и бары</h2>
+  <div class="chips" id="eat-city"></div>
+  <div id="eatwrap"></div>
+</div></section>
+
+<section class="block panel" id="road"><div class="wrap">
+  <div class="eyebrow">Билеты, документы, деньги</div>
+  <h2>Дорога и всё про Калининград</h2>
+  <div class="note" style="margin-top:12px"><b>Срочно:</b> между городами летим самолётами, поезда — запасной вариант. Ближе к датам рейсы дорожают: Москва → Калининград и Калининград → Питер лучше купить на этой неделе. Цены и расписание — Яндекс Расписания и Авиасейлс на 02.12.</div>
+  <div id="legs"></div>
+  <div class="eyebrow sec">Что важно знать</div>
+  <div class="grid g3" id="tips"></div>
+  <div class="eyebrow sec">Чек-лист до поездки</div>
+  <p class="pline" style="margin-bottom:10px">Галочки сохраняются на этом телефоне.</p>
+  <div class="check" id="check"></div>
+</div></section>
+
+<section class="block panel" id="budget"><div class="wrap">
+  <div class="eyebrow">Калькулятор на одного брата</div>
+  <h2>Сколько выйдет на самом деле</h2>
+  <p class="pline" style="margin-top:8px">В переписке закладывали по 50 тысяч. Отметь, куда идём, выбери билеты и жильё — итог пересчитается сразу. Выбор сохраняется на этом устройстве.</p>
+  <div class="presets chips" id="presets" style="margin-top:14px"></div>
+  <div class="bgrid">
+    <div style="display:grid;gap:16px">
+      <div class="bbox"><h3>Дорога и жильё</h3><div id="bfixed"></div></div>
+      <div class="bbox"><h3>Развлечения</h3><div class="bfun" id="bfun"></div></div>
+      <div class="bbox"><h3>Еда и мелочи</h3>
+        <div class="range"><span>Еда и бары в день</span><b id="food-v"></b><input type="range" id="food" min="1000" max="7000" step="250"></div>
+        <div class="range"><span>Метро, такси, экспрессы в день</span><b id="city-v"></b><input type="range" id="cityr" min="200" max="2000" step="100"></div>
+      </div>
+    </div>
+    <div class="bsum" id="bsum"></div>
+  </div>
+</div></section>
+
+<div class="lb" id="lb" role="dialog" aria-label="Фото"><button type="button" class="x" aria-label="Закрыть">×</button><button type="button" class="ar l" aria-label="Назад"><svg><use href="#i-left"/></svg></button><img alt=""><button type="button" class="ar r" aria-label="Вперёд"><svg><use href="#i-right"/></svg></button><div class="c"></div></div>
+<div class="mapfull" id="mapfull"><button type="button" class="x" aria-label="Закрыть">×</button><div class="inner"></div></div>
+
+<footer><div class="wrap">
+  <div class="hand">Хорошей дороги, братья!</div>
+  <p>Собрано 17.11.2026, обновлено 02.12.2026: вместо Минска — Калининград. Источники: переписка «Поездка» и дипресёрч. Цены и расписания — Яндекс Расписания, Авиасейлс, сайты музеев и заведений, Яндекс Афиша; отзывы — Яндекс Карты, 2ГИС, Т—Ж. Карты — Яндекс Карты. Фото — Яндекс Картинки. Перед покупкой сверять цены и время на официальных сайтах.</p>
+</div></footer>
+
+<script>
+var D={"trip":{"title":"Братский евротур","dates":"11–17 декабря 2026","route":"Уфа → Москва → Калининград → Питер → Уфа","hand":"3 брата · 3 города · Балтика · 6 ночей","sub":"Ильгиз, Ильнур и Ленар. Хоккей Россия — Беларусь в Москве, подводная лодка, форт и зимнее море в Калининграде, день рождения Ленара в Питере. Между городами — самолёты, по утрам отсыпаемся: раньше 11:00 ничего не планируем. Днём культура, вечером без культуры.","hero":["H_BROS"]},"stats":[["i-bed","6 ночей","Москва 2 · Калининград 2 · Питер 2"],["i-puck","1 матч","Россия — Беларусь"],["i-glass","40+","баров и рюмочных"],["i-plane","4 перелёта","≈ 5 000 км, без ночных поездов"],["i-wallet","≈ 75–100 тыс.","на брата, всё включено"]],"route":{"cities":[{"n":"Уфа","ll":[54.7348,55.9579],"side":"l"},{"n":"Москва","ll":[55.7558,37.6173],"side":"r","d":"11–13.12"},{"n":"Калининград","ll":[54.7104,20.5101],"side":"b","d":"13–15.12"},{"n":"Питер","ll":[59.9343,30.3351],"side":"r","d":"15–17.12"}],"legs":[{"a":0,"b":1,"kind":"plane","t":"самолёт 2 ч"},{"a":1,"b":2,"kind":"plane","t":"самолёт 3 ч","bend":2.3},{"a":2,"b":3,"kind":"plane","t":"самолёт 2 ч"},{"a":3,"b":0,"kind":"plane","t":"самолёт 2 ч 50 мин"}]},"days":[{"id":"d1","date":"2026-12-11","w":"пт 11.12","city":"msk","t":"Москва: прилёт, Сити и Покровка","tile":"M_PANO","ph":["M_PANO","M_LEMANS","M_ZINZ","M_BLANC"],"meta":"Прилёт 08:10 · Москва-Сити · картинг · пятничная ночь: Зинзивер и Blanc","line":"Ранний прилёт — единственное утро без сна, рейс уже куплен. К 11 — на 89 этаж Москва-Сити, бургеры на высоте, по желанию картинг рядом. Вечером первая пятница у дома: «Рюмка», Зинзивер и танцы в Blanc до утра.","ic":[["i-plane","UT 364 · 08:00 → 08:10"],["i-view","89 этаж"],["i-kart","картинг по желанию"],["i-glass","Зинзивер · Blanc"]],"plan":[["08:00","Вылет из Уфы, UT 364 (Ленар — свой льготный билет). Только ручная кладь"],["08:10","Внуково, терминал А. Экспресс ЦППК до Киевского вокзала, 350 ₽, 35 мин"],["09:30","Без спешки: завтрак и кофе у Киевского вокзала (фудкорт ТЦ «Европейский»), сумки с собой"],["11:00","Москва-Сити: смотровая PANORAMA360 (89 этаж, 2 000 ₽) и «Бургерная 360» там же — бургеры 520–960 ₽"],["13:30","По желанию — картинг Le Mans у станции Шелепиха: 2 800 ₽ за 10 минут"],["15:30","Заселение: квартира на Китай-городе (2 комнаты, 4 кровати). Поспать перед ночью"],["19:00","Ужин: «Рюмка» на Мясницкой (настойки и пельмени)"],["21:00","★ Зинзивер (Покровский б-р, 2/14): главная тусовка района, фирменные настойки, хот-дог с горошком"],["23:30","★ Blanc (Хохловский пер., 7/9, стр. 5): двор XVII века, по выходным диджеи и танцы до утра. Или «Моряк и Чайка» на Покровке, 16 — круглосуточно"]],"alt":[["Если прилёт вымотал","Вместо картинга — поспать: заселение могут дать раньше 15:30, спросить хозяина"]],"wx":[-2,-6,"Москва"],"sun":["08:50","15:56"],"to":"Китай-город"},{"id":"d2","date":"2026-12-12","w":"сб 12.12","city":"msk","t":"Москва: тир и хоккей Россия — Беларусь","tile":"M_VTB","ph":["M_VTB","M_IZM","M_QUEST","M_PYAT"],"meta":"11:00 тир с АК · Красная площадь · 15:30 хоккей · квест-ужастик · Пятницкая","line":"Главный день Москвы. Пострелять из АК, пройти Красной площадью, в 15:30 — сборная России против Беларуси. Вечером квест-ужастик и субботняя ночь на Пятницкой с рюмочными до пяти утра.","ic":[["i-gun","тир АК"],["i-puck","Россия — Беларусь"],["i-ghost","квест"],["i-glass","Пятницкая"]],"plan":[["11:00","Тир «Измайлово» (м. Партизанская): боевой АК, 30 выстрелов — 2 700 ₽ в выходные. Паспорт!"],["12:30","Красная площадь, Никольская в гирляндах. По желанию — ГУМ-каток (сеанс 1 час)"],["14:30","Метро до «Динамо» / «Петровский парк»"],["15:30","Хоккей: Россия — Беларусь, Кубок Первого канала, ВТБ Арена. Билеты от 790 ₽ — на Яндекс Афише или у ФХР"],["18:30","Ужин"],["20:00","Квест-ужастик «Номер 1408» у Курской (7 400 ₽ за команду) или Silent Hill у Савёловской (≈ 8 500 ₽ на троих, страшнее)"],["22:00","★ Пятницкая: «Курорт» (рюмочная, пт–сб до 5 утра), «Концерт Бар»"],["02:00","★ Кто держится — караоке-рюмочная «Евгенич» на Цветном до 6 утра"]],"alt":[["Silent Hill","Самый страшный квест Москвы (9,9 из 10), м. Савёловская — вместо «Номера 1408»"]],"wx":[-3,-7,"Москва"],"sun":["08:51","15:56"],"to":"ВТБ Арена"},{"id":"d3","date":"2026-12-13","w":"вс 13.12","city":"msk","t":"Москва → Калининград: Бункер-42 и самолёт","tile":"M_BUNK","ph":["M_BUNK","M_ZARYAD","K_XMAS","K_HMEL"],"meta":"Выезд 12:00 · бункер на глубине 65 м · 16:55 рейс в Калининград · ёлка и пивоварня «Хмель»","line":"Отсыпаемся до полудня и спускаемся на 65 метров под землю — в Бункер-42 на Таганке. Оттуда одна станция до Павелецкого вокзала и аэроэкспресс в Домодедово. Вечером уже Калининград: ёлка на площади Победы и своё пиво в «Хмеле».","ic":[["i-view","Бункер-42"],["i-plane","16:55 → Калининград"],["i-glass","пивоварня «Хмель»"]],"plan":[["12:00","Выезд из квартиры (договориться с хозяином на 12:00), сумки с собой"],["12:30","Бункер-42 на Таганке (5-й Котельнический пер., 11): командный пункт на глубине 65 м, «запуск ракеты», 1 900 ₽ в выходные. Одна станция от Китай-города"],["14:00","Одна станция по кольцу до «Павелецкой», быстрый обед у вокзала"],["14:30","Аэроэкспресс с Павелецкого вокзала в Домодедово, 45 минут. Ходит примерно раз в полчаса — расписание сверить утром"],["16:55","Уральские авиалинии U6 167, Домодедово → Калининград. Лететь 3 часа: самолёт обходит Литву над Балтикой. Обычный паспорт, границы нет"],["18:55","Храброво. Время уже калининградское — на час меньше московского. Такси в центр: 600–1 200 ₽, полчаса"],["20:00","Заселение в центре"],["20:45","Площадь Победы: ёлка и огни → ужин в ресторане-пивоварне «Хмель» (пл. Победы, 10): пиво варят прямо в зале, открыто до 00:00"],["22:30","★ «Критика Чистого» (Баранова, 2Б, 10 минут пешком): рюмочная с диджеем и танцами, до последнего гостя. По пути — крафт в «Ельцине» (до 00:00). Кто держится — Fiji на Советском, 8: клуб и караоке до 6 утра"]],"alt":[["Пораньше в Калининград","«Россия» FV 6661 в 14:25 из Шереметьево — в городе к 17:00 по местному. Но тогда без Бункера-42: в 11:30 сразу в аэропорт"],["Если рейс отменят","В этот день из Москвы летит ещё пять рейсов: Победа в 16:10 и 17:35, Аэрофлот в 20:45. Поезд не вариант — он идёт через Литву"]],"wx":[-3,-6,"Москва"],"sun":["08:52","15:56"],"to":"Домодедово"},{"id":"d4","date":"2026-12-14","w":"пн 14.12","city":"kgd","t":"Калининград: подлодка, форт и VR-бой","tile":"K_SUB","ph":["K_SUB","K_FORT11","K_FISH","K_VR"],"meta":"11:30 подлодка · 13:00 форт №11 · остров Канта на закате · 16:30 VR-арена · клопсы · «Космодром»","line":"Главный день Калининграда. Залезаем в настоящую подводную лодку — она открыта только в понедельник. Спускаемся в казематы единственного уцелевшего форта, на закате — остров Канта и Рыбная деревня. А когда стемнеет — командная перестрелка в виртуальной реальности, ужин и бар: всё в пяти минутах пешком друг от друга.","ic":[["i-view","подлодка Б-413"],["i-tank","форт №11"],["i-view","остров Канта"],["i-gun","VR-арена"],["i-glass","«Космодром»"]],"plan":[["11:00","⚠ Ровно в 11:00 (в Москве 12:00) купить с телефона билеты в Лахта Центр на 17.12 — lakhta.center, разбирают за минуты. Через вайфай квартиры"],["11:30","Подводная лодка Б-413 (наб. Петра Великого, 9): 600 ₽, сеансы каждые полчаса. Работает только сегодня — во вторник закрыта. Снаружи — «Витязь» и корабли у причала"],["12:20","Такси в форт №11 «Дёнхофф»: 20–25 минут, ≈ 500 ₽. В приложении искать по названию форта, а не по адресу"],["13:00","Экскурсия по форту: казематы, подземные коридоры, подъёмник снарядов, броневой купол. Вход 600 ₽ + экскурсия 150 ₽, час. Обед там же — кафе в немецком стиле; если закрыто, перекусим в Рыбной деревне"],["14:45","Такси к острову Канта, 20 минут"],["15:10","Остров Канта: собор и могила Канта → Медовый мост → Рыбная деревня → маяк (100 ₽, 133 ступени). Закат в 16:11 — самый красивый час"],["16:15","Пешком до ТРЦ «Плаза», 10 минут"],["16:30","VR-арена Warpoint (Ленинский пр., 30, ТРЦ «Плаза»): командный шутер в шлемах — как Counter-Strike, только бегаешь по залу своими ногами. От 1 300 ₽ с человека, записаться заранее"],["18:00","Ужин в «Штайндамм 99» (Житомирская, 22, 5 минут пешком): кёнигсбергские клопсы, борщ с олениной, строганина из пеламиды. Самый популярный ресторан города — бронь заранее"],["20:00","★ «Космодром» (Ленинский пр., 18, 350 метров от ресторана): настойки, музыка 80–00-х, кикер и SEGA, до 03:00. Или на такси в ★ «Татьяну» (К. Маркса, 41) — лучший бар города, но в понедельник до полуночи"]],"alt":[["Пивоварня вместо VR","«Понарт» в 16:30: завод 1849 года и 8 сортов по 0,3, полтора часа, 2 800–3 250 ₽. С острова 10 минут на такси. Время группы подтвердить при записи"],["Проспали","Лодка пускает до 17:30, экскурсия в форте есть ещё в 15:00, VR-арена открыта до полуночи. Но остров Канта тогда — уже в темноте, с огнями"],["Орган в соборе","Каждый день в 18:00, 40 минут, 700 ₽ — если после острова захочется посидеть в тишине. Тогда VR сдвинуть на вечер"]],"note":"Понедельник в Калининграде — музейный выходной: закрыты «Витязь» и шар «Планета Океан». Балтийск тоже мимо: крепость и музей флота закрыты и в понедельник, и во вторник.","wx":[2,-1,"Калининград"],"sun":["08:53","16:11"],"to":"Форт №11"},{"id":"d5","date":"2026-12-15","w":"вт 15.12","city":"kgd","t":"Калининград → Питер: картинг, море, самолёт","tile":"K_ZELEN","ph":["K_ZELEN","K_YUNKART","K_WHEEL","K_SEA"],"meta":"11:00 колесо и картинг · рынок · море в Зеленоградске · копчёная рыба · 18:30 рейс в Питер","line":"Утром — колесо обозрения над Верхним озером и гонка на картах: кто приехал последним, тот платит за обед. Потом с вещами к морю: зимняя Балтика, пирс, смотровая и копчёная рыба в Зеленоградске. Оттуда до аэропорта 20 минут. К ночи — Питер.","ic":[["i-kart","картинг"],["i-view","Балтика"],["i-food","копчёная рыба"],["i-plane","18:30 → Питер"]],"plan":[["11:00","Парк «Юность» (ул. Тельмана, 3, 5 минут на такси): колесо обозрения 45 метров над Верхним озером, 400 ₽"],["11:20","Картинг там же: открытая трасса 300 метров, 10 минут — 1 000–1 300 ₽. В мороз и снег дают только слабые карты. Кто вчера перебрал — тот судья"],["12:00","Центральный рынок (Черняховского, 15, 10 минут пешком): копчёный угорь в вакууме, шпроты и марципан домой"],["12:30","Забрать вещи и выехать из квартиры (договориться на 12:30). Такси в Зеленоградск: 35–40 минут, ≈ 1 200 ₽ за машину"],["13:10","Зеленоградск: пирс и променад, зимнее море. Курортный проспект с котами и ёлкой"],["13:50","«Мурариум» в старой водонапорной башне: круговая смотровая на море и город, 500 ₽, есть лифт"],["14:30","Обед с рыбой: копчёный угорь, балтийская камбала, строганина. Зимой часть кафе у моря закрыта — место выбрать заранее по Яндекс Картам"],["16:00","Такси в Храброво: 12 км, 20 минут, от 700 ₽. Закат в 16:11"],["18:30","Nordwind N4 286, Калининград → Пулково 21:30 — время снова московское"],["22:30","Заселение у Пяти углов"],["23:00","★ Рубинштейна в двух шагах: настоечная ILI (безлимит настоек 999 ₽). Часы во вторник уточнить — если закрыто, улица всё равно гуляет"]],"alt":[["Аэротруба","«Атмосфера» (Московский пр., 186): полёт в потоке воздуха, 2 минуты — 2 300 ₽, 4 минуты — 3 200 ₽. Открыта с 12:00, по записи — тогда вместо картинга и рынка, а к морю на полчаса позже"],["Большой картинг","Extreme39 у стадиона (Солнечный б-р, 25): самая длинная трасса области, 670 метров, ≈ 1 100 ₽ за 10 минут, с 12:00. Про зимний график источники спорят — позвонить заранее"],["Квадроциклы вместо моря","Baltsafari: 2–2,5 часа по лесу и берегу залива, 10 000 ₽ за квадроцикл на двоих, минимум две машины — на троих 20 000 ₽. За руль только трезвым, договариваться заранее"],["Пораньше в Питер","Победа DP 536 в 17:30 — в Пулково в 20:20. Тогда с моря уезжать в 15:00, и в бесплатную норму входит только маленькая сумка"]],"wx":[1,-1,"Калининград"],"sun":["08:54","16:11"],"to":"Зеленоградск"},{"id":"d6","date":"2026-12-16","w":"ср 16.12","city":"spb","t":"Питер: день рождения Ленара","tile":"S_MAZA","ph":["S_MAZA","S_ZOO","S_BSC","S_SEVKAB"],"meta":"Пышки · синий кит · каток · тир · Севкабель · квест · бинго по барам · Маза Парк до утра","line":"Главный день поездки — день рождения Ленара. Днём кит, каток и тир, на закате — Севкабель у залива. Вечером всё, что выбрали: страшный квест, бинго по кварталу писателей и Маза Парк до утра — идея самого Ленара.","ic":[["i-whale","синий кит"],["i-skate","каток"],["i-gun","тир"],["i-ghost","квест"],["i-kart","Маза Парк до 6 утра"]],"plan":[["11:30","Пышечная на Большой Конюшенной: пышки и кофе. Поздравить Ленара, надеть на него корону"],["12:30","Через Дворцовый мост — Зоологический музей: скелет синего кита, мамонты. 700 ₽, билеты на сеанс онлайн"],["14:00","Каток в Новой Голландии: 200–550 ₽, прокат 450 ₽ — пока трезвые"],["15:15","Балтийский стрелковый центр (Блока, 7, 10 минут от Новой Голландии): 30+ моделей от ПМ до «Максима», 1 600–2 000 ₽, ежедневно 9–22. Паспорт"],["16:30","Севкабель Порт (Кожевенная линия, 40): набережная у залива, еда и бары, 10 минут на такси"],["18:30","Квест-ужастик «Бессонница» (Тележная, 37А): актёры, рейтинг 10,0, от 5 000 ₽ за команду. Сказать при брони: «у нас именинник»"],["20:00","Ужин в честь Ленара: «У Ларисы» или рюмочная «Маяк» (яйца с икрой, селёдка)"],["21:30","★ Бинго по кварталу писателей: «Залив» (сет из 6 настоек 1 250 ₽) → Redrum (крафт) → Killfish (дешёвые шоты). Задания — во вкладке «ДР Ленара»"],["23:30","★ Маза Парк (м. Бухарестская): единый билет ≈ 2 000–3 000 ₽ — боулинг, картинг, лазертаг, бар до 6 утра. Онлайн на 10% дешевле"]],"alt":[["Если устанете","Пропустить Севкабель и тир — сразу с катка в квартиру отдохнуть до квеста"],["Ужин на крыше","«Паруса на крыше»: имениннику −20% — вместо «Ларисы», если хочется красиво"]],"wx":[-1,-5,"Санкт-Петербург"],"sun":["09:59","15:53"],"to":"Пять углов","bday":1},{"id":"d7","date":"2026-12-17","w":"чт 17.12","city":"spb","t":"Питер: Лахта, Кронштадт → Уфа","tile":"S_LAKHTA","ph":["S_LAKHTA","S_KRON","S_NEVA","S_PYSH"],"meta":"С вещами на Лахту · Кронштадт · 16:30 вылет · 21:20 дома","line":"Последний день — по пути в аэропорт. Самая высокая смотровая Европы в Лахта Центре, потом по дамбе в Кронштадт: Морской собор и форты. По скоростной трассе в Пулково — и домой.","ic":[["i-view","Лахта 365 м"],["i-view","Кронштадт"],["i-plane","16:30 → Уфа"]],"plan":[["11:00","Выезд из квартиры с вещами, такси к Лахта Центру ≈ 30 мин"],["11:30","Лахта Центр: экскурсия со смотровой на 83 и 86 этажах, 75 минут, 1 700 ₽ в будни. ⚠ По четвергам билеты не продают — купить на 17.12 в понедельник 14.12 в 12:00 на lakhta.center, разбирают за минуты"],["13:00","Такси по дамбе в Кронштадт ≈ 30 мин: Морской собор, Якорная площадь, обед"],["14:30","Такси по ЗСД в Пулково ≈ 50 мин"],["16:30","Рейс «России» FV 6413 → Уфа, 21:20"]],"alt":[["Не достали билеты в Лахту","Тогда Кронштадт спокойнее (11:30–13:30) и пышки на дорожку"],["Ещё вечер в Питере","Nordwind 00:45 или Смартавиа 01:40 в ночь на 18.12 — дешевле, лишний вечер в барах, но домой под утро"]],"wx":[-2,-6,"Санкт-Петербург"],"sun":["10:00","15:53"],"to":"Пулково"}],"cities":{"msk":{"n":"Москва","map":"msk_live","city_map":"msk_city","intro":"Квартира уже снята: Китай-город, 2 комнаты, 4 кровати, 11–13.12, 21 000 ₽ за две ночи. Барные улицы — в пяти минутах пешком. Ниже — что вокруг и куда ходить вечером.","flat":{"n":"Наша квартира","ll":[55.756,37.633],"d":"Китай-город · заезд 15:00, выезд 11:00 · ≈ точка района"},"districts":[{"id":1,"n":"Китай-город — Покровка","tone":"live","k":"M_POKR","poly":[[55.75969,37.6256],[55.769,37.6448],[55.76367,37.65409],[55.7505,37.64263],[55.75425,37.63412]],"price":"живём здесь","bars":"Маросейка, Покровка, Хохловский, Мясницкая","plus":"Самая плотная барная прогулка в Москве, всё пешком, Красная площадь 15 минут.","minus":"В ноябре здесь были полицейские рейды с проверкой документов — паспорт всегда с собой, на улице не пить."},{"id":2,"n":"Замоскворечье — Пятницкая","tone":"top","k":"M_PYAT","poly":[[55.74282,37.61535],[55.74906,37.62452],[55.74709,37.63865],[55.73684,37.64717],[55.73003,37.63809],[55.72972,37.62447]],"price":"7–12 тыс. ₽ за ночь","bars":"Пятницкая: 15 баров, рюмочная «Курорт» до 5 утра","plus":"Больше всего баров в городе, но спокойнее Покровки. С «Новокузнецкой» прямая ветка до Белорусского вокзала.","minus":"У самой Новокузнецкой шумно ночью."},{"id":3,"n":"Тверская — Дмитровка","tone":"ok","k":"M_NIKOL","poly":[[55.75553,37.61437],[55.75937,37.61903],[55.76891,37.61305],[55.7695,37.598],[55.7576,37.5981]],"price":"8–15 тыс. ₽ за ночь","bars":"Столешников, Камергерский, крафт в Гнездниковском","plus":"Самый «столичный» центр, лучшие рестораны.","minus":"Дорого, пафосно, шумная Тверская."}],"streets":[{"n":"Маросейка → Покровка","pts":[[55.75661,37.63014],[55.758,37.637],[55.7589,37.6455],[55.76367,37.65409]]},{"n":"Мясницкая","pts":[[55.75969,37.6256],[55.76537,37.63958],[55.769,37.6448]]},{"n":"Пятницкая","pts":[[55.74443,37.62735],[55.73995,37.62868],[55.7325,37.62675]]},{"n":"Никольская","pts":[[55.75585,37.62083],[55.75911,37.62478]]},{"n":"Столешников","pts":[[55.7625,37.613],[55.7635,37.617]]}],"points":[{"n":"Красная площадь","ll":[55.75359,37.6215],"ic":"★"},{"n":"Хохловский пер.","ll":[55.75689,37.64399],"ic":"🍺"},{"n":"Сандуны","ll":[55.76424,37.62122],"ic":"♨"},{"n":"FIRELINE","ll":[55.7553,37.6335],"ic":"🎯"},{"n":"Номер 1408","ll":[55.75892,37.65099],"ic":"👻"},{"n":"Бункер-42","ll":[55.74165,37.64911],"ic":"☢"}],"avito":{"city":"moskva"}},"kgd":{"n":"Калининград","map":"kgd_live","city_map":"kgd_city","area_map":"kgd_area","area_title":"За городом: море, Балтийск и аэропорт","area_points":[{"n":"Аэропорт Храброво","ll":[54.8822,20.5851],"ic":"✈"},{"n":"Центр города","ll":[54.7197,20.5013],"ic":"★"}],"intro":"Две ночи (13→15.12): прилетаем в воскресенье в 18:55, улетаем во вторник в 18:30. Берём квартиру в центре у площади Победы — все бары, рынок и главный ресторан пешком. Три отдельные кровати на эти даты — 3 000–4 500 ₽ за ночь на всех. Объявления с окраин часто подписаны «центр» — адрес проверять по карте.","districts":[{"id":1,"n":"Центр: площадь Победы — Баранова","tone":"top","k":"K_POBEDA","poly":[[54.7238,20.4984],[54.7247,20.505],[54.722,20.5148],[54.717,20.5131],[54.7111,20.5126],[54.711,20.5092],[54.716,20.503],[54.718,20.4972]],"price":"≈ 2 600–4 500 ₽ за ночь","bars":"Баранова, Гаражная, Советский пр.: «Критика Чистого», «Ельцин», Fiji, «Хмель»","plus":"Главный выбор: все бары пешком, рядом рынок, «Штайндамм 99» и VR-арена. Улицы для поиска: Соммера, Уральская, Минская, Баранова, Пролетарская, Житомирская.","minus":"Шумно, старые дома без лифта. Жильё здесь уходит первым — бронировать сейчас."},{"id":2,"n":"Проспект Мира — Карла Маркса","tone":"ok","k":"K_AMAL","poly":[[54.7192,20.4926],[54.7246,20.4901],[54.7291,20.4877],[54.7282,20.4816],[54.7257,20.4711],[54.7217,20.4698],[54.7203,20.4759]],"price":"≈ 3 100–4 000 ₽ за ночь","bars":"«Татьяна», «Шотыгде?», «Лондон», «Британника»","plus":"Самый красивый район: немецкие виллы, брусчатка, тихо ночью. Своя барная жизнь на Карла Маркса.","minus":"До площади Победы 15–25 минут пешком. В понедельник и вторник половина модных баров на проспекте Мира закрыта."},{"id":3,"n":"Рыбная деревня — остров Канта","tone":"ok","k":"K_FISH","poly":[[54.7096,20.5085],[54.7085,20.5157],[54.7032,20.5231],[54.6983,20.5172],[54.6994,20.5099],[54.6989,20.503],[54.704,20.5057]],"price":"≈ 3 000–4 100 ₽, у воды до 5 500 ₽","bars":"рестораны на набережной, «Космодром» через мост","plus":"Открыточный вид на собор и набережную, главные места под окном.","minus":"Вечером в понедельник и вторник тихо. До баров на Баранова 25–30 минут пешком или такси."}],"streets":[{"n":"Баранова","pts":[[54.7193,20.5013],[54.722,20.5148]]},{"n":"Советский пр.","pts":[[54.7225,20.5],[54.7273,20.4933]]},{"n":"пр. Мира","pts":[[54.7192,20.4926],[54.7203,20.481],[54.7217,20.4698]]},{"n":"Карла Маркса","pts":[[54.729,20.4812],[54.7254,20.4709]]}],"points":[{"n":"Северный вокзал","ll":[54.7214,20.5],"ic":"🚆"},{"n":"Подлодка","ll":[54.70649,20.49364],"ic":"⚓"},{"n":"Остров Канта","ll":[54.70641,20.51209],"ic":"★"},{"n":"VR-арена","ll":[54.71097,20.50823],"ic":"🎮"},{"n":"Парк «Юность»","ll":[54.72903,20.51583],"ic":"🎡"},{"n":"Рынок","ll":[54.7207,20.5104],"ic":"🛍"},{"n":"Маяк","ll":[54.7051,20.51464],"ic":"👁"}],"avito":{"city":"kaliningrad"}},"spb":{"n":"Питер","map":"spb_live","city_map":"spb_city","intro":"Две ночи (15→17.12): прилетаем во вторник в 21:30, улетаем в четверг в 16:30. Удобнее всего жить у Пяти углов: бары и Ямские бани пешком, синяя ветка в Пулково рядом. Самая живая барная жизнь — «квартал писателей». Думская больше не барная.","districts":[{"id":1,"n":"Рубинштейна — Пять углов","tone":"top","k":"S_5UGL","poly":[[59.93319,30.34335],[59.93276,30.34778],[59.92845,30.34742],[59.92543,30.34928],[59.92334,30.3352],[59.92189,30.33192],[59.92032,30.32829],[59.92515,30.32702]],"price":"≈ 5–9 тыс. ₽ за ночь","bars":"Рубинштейна, Пять углов, Владимирская, Загородный","plus":"Ямские бани рядом, Толстовский дом; до «Технологического института» (синяя ветка в Пулково) 10 минут.","minus":"Шумно в пт–сб, зазывалы на Рубинштейна. Старые дома — часто без лифта."},{"id":2,"n":"Квартал писателей: Некрасова — Жуковского","tone":"top","k":"S_NEKR","poly":[[59.93273,30.34799],[59.93903,30.34816],[59.94407,30.34871],[59.94395,30.36076],[59.93817,30.36941],[59.93684,30.36355],[59.93124,30.35991]],"price":"≈ 5–9 тыс. ₽ за ночь","bars":"Некрасова, Жуковского, Маяковского — Redrum, «Залив», «Маяк»","plus":"Больше всего баров на квадратный километр, дешевле Рубинштейна. Дегтярные бани рядом.","minus":"Шумно с середины недели до утра — окна только во двор."},{"id":3,"n":"Невский — Конюшенная","tone":"ok","k":"S_KONUSH","poly":[[59.93618,30.31966],[59.9412,30.32437],[59.94155,30.32885],[59.93613,30.33592],[59.93434,30.33505],[59.93234,30.3271],[59.93067,30.3185]],"price":"на 20–40% дороже","bars":"Конюшенная, «Ипполит», Пышечная","plus":"Эрмитаж, Исаакий и Спас пешком; синяя ветка прямо до Пулково.","minus":"Дорого и туристично; на Думской может идти стройка."}],"streets":[{"n":"Рубинштейна","pts":[[59.93284,30.34613],[59.92618,30.34238]]},{"n":"Некрасова","pts":[[59.93903,30.34816],[59.93817,30.36941]]},{"n":"Жуковского","pts":[[59.93605,30.34798],[59.93588,30.36035]]},{"n":"Б. Конюшенная","pts":[[59.93583,30.32204],[59.9412,30.32437]]}],"dead":[{"n":"Думская — бары закрыты","pts":[[59.93482,30.33022],[59.93234,30.3271]]}],"points":[{"n":"Витебский вокзал","ll":[59.91865,30.33013],"ic":"🚆"},{"n":"Ямские бани","ll":[59.92543,30.34928],"ic":"♨"},{"n":"Дегтярные бани","ll":[59.93032,30.37005],"ic":"♨"},{"n":"Пышечная","ll":[59.93758,30.32263],"ic":"☕"},{"n":"Толстовский дом","ll":[59.92936,30.34248],"ic":"★"},{"n":"Московский вокзал","ll":[59.9274,30.36349],"ic":"🚆"}],"avito":{"city":"sankt-peterburg"}}},"fun":{"msk":[{"k":"M_VTB","n":"Хоккей: Россия — Беларусь","p":"от 790 ₽","tier":0,"when":"сб 12.12 · 15:30","w":"ВТБ Арена · м. Динамо","d":"Кубок Первого канала. В КХЛ пауза, зато сборная. Наш единственный матч за поездку.","who":"Ильнур хотел на матч","ll":[55.79129,37.55864],"url":"https://afisha.yandex.ru/moscow/selections/first-channel-cup","top":1},{"k":"M_LEMANS","n":"Картинг Le Mans","p":"2 800 ₽ / 10 мин","tier":1,"when":"пт 11.12 после 14:00","w":"Шелепиха, рядом с Сити","d":"Трасса 650 м. Формат «квалификация + гонка» — 4 800 ₽. MIKS на Дубровке — та же цена, трасса 500 м.","who":"Ленар: «картинги погонять»","ll":[55.7588,37.52667],"url":"https://lemanskarting.ru","top":1},{"k":"M_IZM","n":"Тир «Измайлово» — АК","p":"2 700 ₽ / 30 выстрелов","tier":1,"when":"сб 12.12 утром","w":"Измайловский пр-д, 11 · м. Партизанская","d":"Боевые АКМ, АК-104, АК-101 с инструктором. В будни 1 800 ₽ за 20.","who":"Ленар: «я бы пострелял»","ll":[55.79901,37.76764],"url":"https://tir-izmailovo.ru/price"},{"k":"M_PANO","n":"PANORAMA360 + бургерная","p":"2 000 ₽ + 520–960 ₽","tier":1,"when":"пт 11.12 утром","w":"Башня «Федерация», 89 этаж","d":"Смотровая и самая дешёвая еда на высоте — бургерная там же, по билету смотровой.","who":"Ильнур: «ресторан в Сити на последнем этаже»","ll":[55.74968,37.53753],"url":"https://panorama360.ru"},{"k":"M_GUM","n":"ГУМ-каток","p":"от ≈ 900 ₽","tier":0,"when":"сб 12.12 днём","w":"Красная площадь","d":"Каток у Кремля — главная зимняя открытка. Цену сезона объявят 25.11.","who":"Ильнур: «каток тоже интересно»","ll":[55.7547,37.62144]},{"k":"M_QUEST","n":"Квест-ужастик","p":"7 400–8 500 ₽ на троих","tier":1,"when":"сб 12.12 вечер","w":"«Номер 1408» у Курской · Silent Hill у Савёловской","d":"Silent Hill — 9,9 из 10 по 1 234 командам, очень страшно. «Номер 1408» ближе к дому.","who":"Ильгиз и Ильнур: «квест-ужастик на троих»","ll":[55.75892,37.65099],"url":"https://mir-kvestov.ru/quests/queststars-silent-hill"},{"k":"M_BUNK","n":"Бункер-42 на Таганке","p":"1 400–1 900 ₽","tier":0,"when":"ежедневно 10–21","w":"5-й Котельнический пер., 11","d":"Командный пункт на глубине 65 м, «запуск ракеты».","ll":[55.74165,37.64911]}],"kgd":[{"k":"K_SUB","n":"Подводная лодка Б-413","p":"600 ₽","tier":0,"when":"пн 14.12 — во вторник закрыта","w":"Музей Мирового океана · наб. Петра Великого, 9","d":"Настоящая дизельная лодка: торпедный отсек, центральный пост, люки-норы. Сеансы каждые полчаса с 10 до 18. Рядом у причала — «Витязь» и корабли, снаружи бесплатно.","who":"Ильнур: про подлодки интересно","ll":[54.70649,20.49364],"url":"https://world-ocean.ru/posetitelyam/vremya-raboty","top":1},{"k":"K_FORT11","n":"Форт №11 «Дёнхофф»","p":"600 ₽ + экскурсия 150 ₽","tier":0,"when":"ежедневно · экскурсии 11, 13, 15, 17","w":"ул. Энергетиков, 12 · такси 20–25 мин","d":"Единственный форт Кёнигсберга, который уцелел целиком: казематы, подземные коридоры, подъёмник снарядов, броневой купол. Внутри кафе в немецком стиле. На карте искать по названию, а не по адресу.","who":"Ильнур: бункеры Германии","ll":[54.65685,20.56755],"url":"https://fortdonhoff.ru","top":1},{"k":"K_KANT","n":"Остров Канта, собор и Рыбная деревня","p":"бесплатно · маяк 100 ₽ · орган 700 ₽","tier":0,"when":"в любой день, лучше засветло","w":"ул. Канта, 1 · центр","d":"Главная открытка города: готический собор XIV века, могила Канта, Медовый мост и набережная с маяком — 133 ступени и лучший вид на остров. В соборе каждый день в 14:00 и 18:00 играет орган: 40 минут, билеты без мест.","who":"первый раз в городе — обязательно","ll":[54.70641,20.51209],"top":1},{"k":"K_VR","n":"VR-арена Warpoint","p":"от 1 300 ₽ с человека","tier":0,"when":"ежедневно 10:00–00:00, по записи","w":"Ленинский пр., 30 · ТРЦ «Плаза» · центр","d":"Командный шутер в шлемах виртуальной реальности: как Counter-Strike, только бегаешь по залу своими ногами. От двух до десяти игроков. В пяти минутах от ресторана и бара.","who":"современное, не история","ll":[54.71097,20.50823],"url":"https://kaliningrad.warpoint.ru/","top":1},{"k":"K_WHEEL","n":"Колесо обозрения и картинг в «Юности»","p":"колесо 400 ₽ · карт 1 000–1 300 ₽","tier":0,"when":"ежедневно 11–21","w":"парк «Юность», ул. Тельмана, 3","d":"Колесо 45 метров над Верхним озером. Там же открытый картинг: трасса 300 метров, заезд 10 минут. В мороз и снег дают только слабые карты.","who":"современное, не история","ll":[54.72903,20.51583],"url":"https://www.park-unost.ru/","top":1},{"k":"K_ZELEN","n":"Море: Зеленоградск и смотровая","p":"такси ≈ 1 200 ₽ за машину · смотровая 500 ₽","tier":0,"when":"вт 15.12 — по пути в аэропорт","w":"30 км от города, 12 км от аэропорта","d":"Балтика зимой: пирс, променад, шторм и копчёная рыба. Город плоский, кафе работают всю зиму, до Храброво 20 минут. В старой водонапорной башне — «Мурариум»: наверху круговая смотровая на море, есть лифт. Светлогорск красивее, но дальше и в стройке.","who":"Ильнур: день на море","ll":[54.9638,20.477],"url":"https://murarium.ru/kontakty","top":1},{"k":"K_PONART","n":"Пивоварня «Понарт»: 8 сортов","p":"2 800–3 250 ₽","tier":1,"when":"пн 16:30 — подтвердить при записи","w":"Киевский пер., 1 · такси 10 мин","d":"Завод 1849 года: цех, смотровая башня и дегустация восьми сортов по 0,3. Полтора часа. В плане — запасной вариант вместо VR-арены.","who":"Ильнур: дегустация","ll":[54.68145,20.48686],"url":"https://gid-kaliningrad.ru/ehkskursiya-pivovarnya-ponarth"},{"k":"K_AERO","n":"Аэротруба «Атмосфера»","p":"2 мин — 2 300 ₽ · 4 мин — 3 200 ₽","tier":2,"when":"пн–ср 12–18, по записи","w":"Московский пр., 186 · такси 10 мин","d":"Полёт в потоке воздуха с инструктором — как прыжок с парашютом, только без самолёта. Двух минут новичку хватает с головой. Дорого за минуту, зато такого дома нет.","who":"современное, не история","ll":[54.70823,20.55319],"url":"https://atmosfera39.ru/"},{"k":"K_KART39","n":"Большой картинг Extreme39","p":"≈ 1 100 ₽ за 10 минут","tier":0,"when":"с 12:00 · зимний график уточнить","w":"Солнечный б-р, 25 · у стадиона","d":"Самая длинная трасса области — 670 метров, с хронометражем. Открытая, зависит от погоды. Про понедельник и зиму источники спорят: позвонить заранее.","ll":[54.69812,20.53489],"url":"https://extreme39.ru/"},{"k":"K_QUAD","n":"Квадроциклы Baltsafari","p":"10 000 ₽ за машину на двоих","tier":2,"when":"по записи · минимум 2 квадроцикла","w":"база за городом, 2–2,5 часа","d":"Восемнадцать километров по лесу и берегу залива с инструктором, экипировка и перекус в цене. На троих — две машины, 20 000 ₽. За руль только трезвым, поэтому после бара не подойдёт.","ll":[54.5,20.0],"url":"http://baltsafari39.ru/"},{"k":"K_MARZ","n":"Бранденбургские ворота и марципан","p":"бесплатно","tier":0,"when":"ежедневно 10–21","w":"ул. Багратиона, 137","d":"Единственные ворота, через которые до сих пор ходит трамвай. Внутри музей марципана с магазином — готовый подарок домой. 20 минут.","ll":[54.69728,20.49468]},{"k":"K_BALT","n":"Балтийск — не в этот раз","p":"такси от 1 500 ₽ в одну сторону","tier":2,"when":"крепость и музей флота: пн и вт закрыты","w":"45 км, час на машине","d":"База Балтийского флота. В наши дни закрыты и крепость, и музей — останется набережная и паром на косу в сумерках, а подлодка и форт выпадут. Ехать со среды по воскресенье.","ll":[54.64064,19.89115]}],"spb":[{"k":"S_ZOO","n":"Зоологический музей","p":"700 ₽","tier":0,"when":"ср 16.12 · 11–19 (вт выходной)","w":"Университетская наб., 1","d":"Скелет синего кита, мамонты — 30 000 экспонатов. Вход по сеансам, билеты онлайн.","who":"Ильгиз: «я бы сходил»","ll":[59.94236,30.30401],"url":"https://www.zin.ru/museum/info.html"},{"k":"S_NEWH","n":"Каток в Новой Голландии","p":"200–550 ₽ + прокат 450 ₽","tier":0,"when":"ежедневно 09:45–21:45","w":"наб. Адмиралтейского канала, 2","d":"Вечером по пн–чт музыкальные сеансы. Выпивших на лёд не пускают.","who":"Ильнур: каток","ll":[59.93036,30.29181]},{"k":"S_LAKHTA","n":"Лахта Центр","p":"1 800–2 100 ₽","tier":1,"when":"ср–вс?","w":"Лахтинский пр., 2","d":"Самая высокая смотровая Европы, 365 м. Билеты только на lakhta.center за 3–4 дня, разбирают за минуты.","ll":[59.98712,30.17072]},{"k":"S_MAZA","n":"Маза Парк","p":"≈ 2 000–3 000 ₽","tier":1,"when":"ср 16.12 — ночь ДР Ленара, до 06:00","w":"Бухарестская, 30 · ТРК «Континент»","d":"Один билет — безлимит: боулинг, картинг, лазертаг, VR, бар. Днём дети, ночью — компании. Онлайн дешевле на 10%.","who":"Ленар: «маза парк прикольная тема»","ll":[59.88374,30.3693],"url":"https://mazapark.ru/spb-bukharestskaya","top":1},{"k":"S_BSC","n":"Балтийский стрелковый центр","p":"1 600–2 000 ₽","tier":1,"when":"будни с 14:00?","w":"ул. Блока, 7 · Коломна","d":"30+ моделей: от ПМ и Кольта до «Максима». Паспорт у каждого, часы уточнить.","who":"Ленар: пострелять","ll":[59.92438,30.27671]},{"k":"S_QUEST","n":"Квест «Бессонница»","p":"от 5 000 ₽ за команду","tier":1,"when":"по записи","w":"Тележная, 37А · пл. Александра Невского","d":"Хоррор с актёрами, 16+, рейтинг 10,0. Запасной — «Зов Кэти» на 6-й Советской.","who":"квест-ужастик","ll":[59.924,30.37678]},{"k":"S_KRON","n":"Кронштадт","p":"автобус 88 ₽","tier":0,"when":"полдня","w":"автобус 101 от «Беговой»","d":"Морской собор, Якорная площадь, форты на дамбе — почти без туристов.","ll":[59.99844,29.7678]},{"k":"S_SEVKAB","n":"Севкабель Порт","p":"вход 0 ₽","tier":0,"when":"бары до ночи","w":"Кожевенная линия, 40","d":"Набережная у залива, бары, вид на ЗСД.","ll":[59.92425,30.24247]}]},"eat":{"msk":[{"k":"M_RYUMKA","n":"«Рюмка»","p":"настойка 150 ₽","c":"рюмочная · Мясницкая, 32","d":"Настойки, пельмени 250 ₽, бутерброды.","ll":[55.76537,37.63958]},{"k":"M_KUROR","n":"★ «Курорт»","p":"≈ 1 000–1 500 ₽","c":"рюмочная · Пятницкая, 31","d":"Советский курорт, 15+ своих настоек, пт–сб до 5 утра. Обязательно — сб 12.12.","ll":[55.73995,37.62868],"must":1},{"k":"M_EVG","n":"★ «Евгенич»","p":"≈ 1 500 ₽","c":"караоке-рюмочная · Цветной б-р","d":"Квартира 80-х, 25 настоек, до 6 утра — братьям попеть. Обязательно — финал субботы.","ll":[55.77006,37.6204],"must":1},{"k":"M_DEPO","n":"Фудмолл «Депо»","p":"800–1 800 ₽","c":"фуд-холл · у Белорусского","d":"Каждый берёт своё. Рядом Белорусский вокзал — аэроэкспресс в Шереметьево.","ll":[55.78019,37.593]},{"k":"M_CRAFT","n":"Craft Republic","p":"пиво 380 ₽","c":"крафт · Гнездниковский","d":"Эксперименты, медовуха, бургеры 480–620 ₽.","ll":[55.7627,37.60548]},{"k":"M_ZINZ","n":"★ Зинзивер","p":"настойки ≈ 300 ₽","c":"бар-тусовка · Покровский б-р, 2/14","d":"Главная тусовка Китай-города от команды легендарного клуба ОГИ: фирменные настойки, хот-дог с горошком. Обязательно — пт 11.12.","ll":[55.7585,37.6462],"must":1},{"k":"M_BLANC","n":"★ Blanc","p":"≈ 1 500–2 500 ₽","c":"ресторан-клуб · Хохловский пер., 7/9","d":"Двор XVII века: днём ресторан, ночью диджеи, по выходным танцы до утра. Обязательно — ночь с пт на сб.","ll":[55.7556,37.6413],"must":1},{"k":"M_MORYAK","n":"«Моряк и Чайка»","p":"до 1 000 ₽","c":"бар · Покровка, 16 · круглосуточно","d":"Диджеи и живая музыка, работает всю ночь — запасной вариант, если в Blanc очередь.","ll":[55.7593,37.6448]},{"k":"M_BURG","n":"Бургерная «360»","p":"520–960 ₽","c":"на 89 этаже","d":"Самая дешёвая еда с видом на Москву (вход по билету смотровой).","ll":[55.74968,37.53753]}],"kgd":[{"k":"K_KRIT","n":"★ «Критика Чистого»","p":"коктейли 500–550 ₽","c":"рюмочная с танцами · Баранова, 2Б","d":"Народный бар города: настойки, шоты, диджей. В том же дворе ещё «Аку Таку» и спорт-бар. С 14:00 до последнего гостя. Обязательно — вс 13.12.","ll":[54.7219,20.5126],"must":1},{"k":"K_KOSMO","n":"★ «Космодром»","p":"пиво 360–440 ₽","c":"настойки и музыка 80–00-х · Ленинский пр., 18 · до 03:00","d":"Скафандры, кикер и приставка SEGA. Открыт каждый день до трёх ночи — спасает тихий понедельник. Обязательно — пн 14.12.","ll":[54.7138,20.5055],"must":1},{"k":"K_TATYANA","n":"★ «Татьяна»","p":"чек 240–1 000 ₽","c":"рюмочная под поздний СССР · К. Маркса, 41","d":"Лучший бар города по местной премии: чебуреки, настойки, бальзамы. В пн и вт до полуночи — заехать на такси, 10 минут от центра.","ll":[54.7254,20.4709],"must":1},{"k":"K_ELTSIN","n":"«Ельцин»","p":"16 кранов","c":"крафтовое пиво · Гаражная, 2","d":"16 кранов, свой сидр, музыкальный автомат и кикер. Вс с 14:00, пн–вт с 16:20, до полуночи.","ll":[54.7245,20.5052]},{"k":"K_FIJI","n":"Fiji","p":"коктейли ≈ 700 ₽","c":"клуб и караоке · Советский пр., 8 · 20:00–06:00","d":"Единственный клуб с танцполом, открытый в вс–вт до утра: остальные закрыты до пятницы. Дресс-код, не в спортивном. Оценки средние — без ожиданий.","ll":[54.7225,20.5]},{"k":"K_HMEL","n":"«Хмель»","p":"чек 1 200–2 000 ₽","c":"ресторан-пивоварня · пл. Победы, 10","d":"Пять сортов пива варят прямо в зале, строганина, коптильня. До 00:00. Ужин в день прилёта.","ll":[54.7198,20.5039]},{"k":"K_BRIT","n":"«Британника»","p":"пиво 85–395 ₽","c":"паб со своей пивоварней · Баранова, 30","d":"Самое дешёвое местное пиво в центре, 19 кранов, футбол, большие порции. До 00:00.","ll":[54.7215,20.5091]},{"k":"K_HARRY","n":"«Гарри Джонсон»","p":"чек 900–2 000 ₽","c":"шоты и танцы · Гвардейский пр., 3","d":"Сотня коктейлей и шотов, диджей. Каждый день до 02:00.","ll":[54.7189,20.4994]},{"k":"K_SHTEIN","n":"«Штайндамм 99»","p":"чек 1 200–1 600 ₽","c":"кёнигсбергская кухня · Житомирская, 22","d":"Клопсы, борщ с олениной, строганина из пеламиды. Самый популярный ресторан города — бронь обязательна. Ужин в понедельник.","ll":[54.7106,20.5067]},{"k":"K_FISHER","n":"«Тётка Фишер»","p":"клопсы 955 ₽ · рулька 1 595 ₽","c":"немецкая кухня и пиво · Шевченко, 11А","d":"Запасной вариант в 350 метрах от «Штайндамма»: шумнее, порции больше. Вечером тоже по брони.","ll":[54.7115,20.511]},{"k":"K_RYNOK","n":"Центральный рынок","p":"угорь 2 400–4 000 ₽ за кг","c":"рыба и марципан домой · Черняховского, 15 · 8–19","d":"Копчёный угорь (просить вакуум), камбала, шпроты «За Родину» 150–350 ₽, марципан. Зайти во вторник после «Бункера».","ll":[54.7207,20.5104]},{"k":"K_CROIS","n":"«Круассан-кафе»","p":"≈ 500 ₽","c":"завтраки весь день · пр. Мира, 23","d":"Яичницы, омлеты, сырники — когда проснулись в одиннадцать. С 8 до 21.","ll":[54.7198,20.4866]}],"spb":[{"k":"S_PYSH","n":"Пышечная","p":"150–300 ₽","c":"Б. Конюшенная, 25","d":"Легенда: пышки с сахарной пудрой и кофе.","ll":[59.93758,30.32263]},{"k":"S_MAYAK","n":"Рюмочная «Маяк»","p":"от 300 ₽","c":"Маяковского, 20","d":"Настоящая советская: яйца с икрой, селёдка.","ll":[59.93688,30.3547]},{"k":"S_REDRUM","n":"Redrum","p":"700–1 200 ₽","c":"крафт · Некрасова, 26","d":"24 крана AF Brew, 4,9 по 2 700 оценкам.","ll":[59.939,30.35708]},{"k":"S_HIPPO","n":"«Ипполит»","p":"≈ 700 ₽","c":"рюмочная · Казанская, 26","d":"Как в «Иронии судьбы»: оливье, пельмени, настойки.","ll":[59.93067,30.3185]},{"k":"S_LARISA","n":"«У Ларисы»","p":"от 600 ₽","c":"Рубинштейна, 29","d":"Рюмочная с пловом, лагманом и чебуреками.","ll":[59.92674,30.34223]},{"k":"S_NEKR","n":"★ «Залив»","p":"настойки 250 ₽","c":"Некрасова","d":"Самый тусовочный бар улицы, сет из 6 настоек 1 250 ₽. Обязательно — бинго 16.12.","ll":[59.9386,30.358],"must":1},{"k":"S_KILLF","n":"Killfish","p":"шоты ≈ 100–200 ₽","c":"сеть дешёвых баров · Некрасова","d":"Самые дешёвые шоты на улице — точка бинго, чтобы не разориться.","ll":[59.9389,30.354]},{"k":"S_ILI","n":"★ Настоечная ILI","p":"безлимит 999 ₽","c":"Рубинштейна, 27","d":"Безлимит на настойки — в 100 метрах от Пяти углов. Обязательно — вт 15.12 после прилёта.","ll":[59.92733,30.34172],"must":1}]},"legs":[{"n":"Уфа → Москва","date":"пт 11.12","status":"куплено","opts":[["✈ Utair UT 364","08:00 → 08:10 Внуково","≈ 2 890 ₽ + место","Ильгиз и Ильнур — куплено, без багажа. Ленар — свой льготный билет",1]]},{"n":"Москва → Калининград","date":"вс 13.12","status":"купить сейчас","opts":[["✈ Уральские U6 167","16:55 Домодедово → 18:55 Храброво","≈ 5 100 ₽","10 кг в салон в цене. Аэроэкспресс с Павелецкого вокзала. Наш выбор",1],["✈ Победа DP 6831","16:10 Шереметьево → 17:55","≈ 4 300 ₽ · с багажом ≈ 6 100 ₽","В бесплатную норму входит только маленькая сумка",0],["✈ Победа DP 263","17:35 Внуково → 19:15","≈ 4 300 ₽ · с багажом ≈ 6 100 ₽","То же, из Внуково",0],["✈ «Россия» FV 6661","14:25 Шереметьево → 16:05","≈ 5 200 ₽","Плюс три часа вечера в Калининграде, но тогда без Бункера-42",0],["🚆 Поезд","идёт через Литву","—","Нужны загранпаспорт и транзитный документ — не рассматриваем",0]]},{"n":"Калининград → Питер","date":"вт 15.12","status":"купить сейчас","opts":[["✈ Nordwind N4 286","18:30 Храброво → 21:30 Пулково","≈ 5 000 ₽","10 кг в салон в цене. Весь световой день — на море. Наш выбор",1],["✈ Победа DP 536","17:30 → 20:20 Пулково","≈ 3 200 ₽ · с багажом ≈ 5 100 ₽","На час раньше в Питере, но с моря уезжать в 15:00",0],["✈ «Россия» FV 6330","19:05 → 22:00 Пулково","≈ 5 500–6 800 ₽","Запасной, цена в двух источниках разная",0],["✈ Nordwind N4 282","12:20 → 15:20 Пулково","≈ 4 100 ₽","Без моря, зато длинный вечер в Питере",0]]},{"n":"Питер → Уфа","date":"чт 17.12","status":"купить скоро","opts":[["✈ «Россия» FV 6413","16:30 → 21:20","≈ 7 700–8 700 ₽","Ежедневно. Утром отоспаться, Лахта и Кронштадт по пути",1],["✈ Nordwind / Смартавиа","00:45 / 01:40 в ночь на 18.12","≈ 6 000–7 800 ₽","Ещё вечер в Питере, но домой под утро",0]]}],"tips":[["i-bed","Режим","Вечером и ночью гуляем, утром спим: в плане ничего раньше 11:00 (кроме прилёта 11.12). Выезд из квартир — сразу договориться с хозяевами на 12:00."],["i-id","Документы","В Калининград самолётом — по обычному паспорту: рейс внутренний, границу не проходим, загран не нужен. Поезд не подходит: он идёт через Литву, там нужны загранпаспорт и транзитный документ. К границе в области не подъезжать."],["i-phone","Время и связь","В Калининграде на час меньше, чем в Москве: всё время в плане — местное. Мобильный интернет там иногда отключают целиком, поэтому до вылета скачать карту города, сохранить посадочные и адрес квартиры. В телефоне включить ручной выбор сети: если он зацепится за литовскую вышку, интернет отключат на сутки."],["i-glass","Алкоголь в Калининграде","В магазинах продают только с 11:00 до 21:00. В воскресенье прилетаем позже — в магазине уже не купить, только в барах. «Старый Кёнигсберг» домой — днём во вторник, до аэропорта."],["i-card","Деньги","Везде рубли и карты. Наличные всё равно взять: 5–10 тысяч на троих — на такси и еду, если пропадёт интернет."],["i-taxi","Аэропорты и такси","Домодедово — аэроэкспресс с Павелецкого вокзала, 45 минут. Храброво — в 25 км от центра Калининграда: такси 600–1 200 ₽ и полчаса, автобус 244-Э — 165 ₽ и 45 минут (из аэропорта последний в 22:00). От Зеленоградска до Храброво — 20 минут и от 700 ₽."],["i-shield","Китай-город","В ноябре там были полицейские рейды с проверкой документов. Паспорт всегда с собой, на улице не пить, вечером не стоять компанией у парка «Горка»."],["i-snow","Погода и свет","Москва и Питер: 0…−6, мокрый снег. Калининград: около +2 днём, сыро и ветер с моря, по ощущениям −5. Светло в Москве ≈ 7 ч, в Калининграде 7 ч (с 9 до 16), в Питере 6 ч. Непромокаемая обувь, шапка, куртка от ветра. Ручная кладь — без пауэрбанков больше 100 Вт·ч."],["i-shirt","Одежда","В клубы — не в спортивном: с фейсконтролем лучше не спорить. «В трениках не получится» 😄"]],"check":["Ленар — купить билет Уфа → Москва (льготный)","Рейс Москва → Калининград 13.12 — Уральские U6 167, 16:55 из Домодедово","Рейс Калининград → Питер 15.12 — Nordwind N4 286, 18:30","Рейс Питер → Уфа 17.12 — «Россия» 16:30","Билеты на хоккей Россия — Беларусь 12.12","Квартира в Калининграде на 13→15.12 (центр, у площади Победы)","Квартира в Питере на 15→17.12 (Пять углов)","VR-арена Warpoint (ТРЦ «Плаза») — записаться на 14.12, 16:30","«Штайндамм 99» — бронь на 14.12, 18:00","Подлодка Б-413 — билеты онлайн на 14.12, сеанс 11:30","Форт №11 — экскурсия 14.12 в 13:00 (бронь не нужна, касса с 10:30)","Квест «Бессонница» на 16.12, 18:30 («у нас именинник»)","Маза Парк — билеты онлайн на 16.12 (−10%)","⚠ Лахта Центр — купить 14.12 ровно в 12:00 по Москве (в Калининграде это 11:00) на lakhta.center на 17.12, ≈ 11:30","Квест в Москве — забронировать","Скачать карту Калининграда, снять наличные, включить ручной выбор сети"],"budget":{"fixed":[{"id":"f_fly1","n":"Самолёт Уфа → Москва","v":4000,"note":"куплен, с выбором места"},{"id":"f_flat_msk","n":"Квартира Москва, 2 ночи","v":7000,"note":"21 000 ₽ на троих (Ильгиз 11 000, братья по 5 000)"},{"id":"f_air","n":"Дорога в аэропорты","v":1500,"note":"аэроэкспрессы, такси из Храброво и из Пулково"}],"choice":[{"id":"c_tr1","n":"Москва → Калининград","opts":[["Уральские, 10 кг в цене",5100],["Победа с багажом",6100],["Победа, маленькая сумка",4300]],"def":0},{"id":"c_flat_kgd","n":"Квартира Калининград, 2 ночи","opts":[["центр, 4 тыс./ночь",2700],["попроще, 3 тыс./ночь",2000]],"def":0},{"id":"c_tr2","n":"Калининград → Питер","opts":[["Nordwind, 10 кг в цене",5000],["Победа с багажом",5100],["Победа, маленькая сумка",3200]],"def":0},{"id":"c_flat_spb","n":"Квартира Питер, 2 ночи","opts":[["хорошая, 8 тыс./ночь",5300],["простая, 5 тыс./ночь",3300]],"def":0},{"id":"c_fly2","n":"Самолёт Питер → Уфа","opts":[["«Россия» 16:30",8200],["ночной рейс",6500]],"def":0}],"fun":[["b_hok1","Хоккей Россия — Беларусь",1500,1],["b_tir","Тир «Измайлово», АК",2700,1],["b_pano","PANORAMA360",2000,1],["b_quest","Квест-ужастик в Москве",2500,1],["b_bunk","Бункер-42",1900,1],["b_kart","Картинг Le Mans",2800,0],["b_gum","ГУМ-каток",1000,0],["b_sub","Подлодка Б-413",600,1],["b_fort11","Форт №11 с экскурсией",750,1],["b_mayak","Маяк в Рыбной деревне",100,1],["b_vr","VR-арена Warpoint",1300,1],["b_kgdtaxi","Такси: форт, парк, море",1500,1],["b_kart2","Картинг в «Юности»",1200,1],["b_wheel","Колесо обозрения",400,1],["b_murar","Смотровая в Зеленоградске",500,1],["b_ponart","«Понарт»: 8 сортов пива",3000,0],["b_aero","Аэротруба, 2 минуты",2300,0],["b_organ","Орган в соборе",700,0],["b_zoo","Зоомузей",700,1],["b_rink","Каток Новая Голландия",1000,1],["b_bsc","Балтийский стрелковый центр",1800,1],["b_quest3","Квест «Бессонница»",1700,1],["b_maza","Маза Парк ночью",2500,1],["b_bday0","ДР Ленара: ужин и бинго по барам",3000,1],["b_clubs","Клубы: вход и коктейли",3000,1],["b_lakhta","Лахта Центр",1700,1],["b_kron","Кронштадт и такси",1500,1]],"food":3000,"city":500,"days":7,"presets":[{"n":"Эконом","ch":[0,1,0,1,1],"fun":["b_hok1","b_tir","b_quest","b_bunk","b_sub","b_fort11","b_mayak","b_vr","b_kgdtaxi","b_zoo","b_rink","b_quest3","b_maza","b_bday0"],"food":2000},{"n":"Нормально","ch":[0,0,0,0,0],"fun":["b_hok1","b_tir","b_pano","b_quest","b_bunk","b_sub","b_fort11","b_mayak","b_vr","b_kgdtaxi","b_kart2","b_wheel","b_murar","b_zoo","b_rink","b_bsc","b_quest3","b_maza","b_bday0","b_clubs","b_lakhta","b_kron"],"food":3000},{"n":"Шикуем","ch":[0,0,0,0,0],"fun":["b_hok1","b_tir","b_pano","b_quest","b_bunk","b_kart","b_gum","b_sub","b_fort11","b_mayak","b_vr","b_kgdtaxi","b_kart2","b_wheel","b_murar","b_ponart","b_aero","b_organ","b_zoo","b_rink","b_bsc","b_quest3","b_maza","b_bday0","b_clubs","b_lakhta","b_kron"],"food":4500}]},"bday":{"intro":"Среда, 16.12, Питер. Днём по плану — пышки, синий кит и каток, а вечер — под именинника. Вы выбрали три сценария — первый собирает их в один вечер, остальные — если захочется проще. Цены — с брата; если Ленара угощаете, умножьте на 1,5.","variants":[{"k":"S_BSC","n":"Всё сразу — по голосованию","tag":"наш выбор","p":"≈ 6 000 ₽ с брата","vibe":"То, что вы выбрали, в одном вечере: страх, настойки, бинго и Маза Парк до утра.","plan":[["18:30","Квест-ужастик «Бессонница» (Тележная, 37А): актёры, рейтинг 10,0"],["20:00","Ужин «У Ларисы» или «Маяк», торт со свечой"],["21:30","Бинго по кварталу писателей: «Залив» → Redrum → Killfish"],["23:30","Маза Парк: боулинг, картинг, лазертаг, бар до 6 утра"]],"fun":"Кто первым закроет ряд в бинго — тому братья оплачивают Маза Парк."},{"k":"S_MAZA","n":"Маза-именины","tag":"попроще","p":"≈ 4 000 ₽ с брата","vibe":"Плов, торт со свечой, а потом всю ночь играть, как в 15 лет. Маза Парк — идея самого Ленара.","plan":[["19:30","«У Ларисы» на Рубинштейна: плов, чебуреки, первая рюмка за Ленара, ≈ 1 200 ₽"],["21:30","Торт со свечой в квартире — купить днём в кондитерской рядом"],["22:30","Маза Парк (м. Бухарестская): единый билет ≈ 2 000–3 000 ₽ — боулинг, картинг, лазертаг, бар до 6 утра"]],"fun":"Турнир по боулингу: кто проиграл имениннику — покупает шоты. Ленар выбирает все игры."},{"k":"S_NEKR","n":"Бинго по кварталу писателей","tag":"дешевле всего","p":"≈ 3 000 ₽ с брата","vibe":"Пешая барная прогулка: в каждом баре — задание из бинго ниже. Всё в 10 минутах от квартиры.","plan":[["19:00","Рюмочная «Маяк» (Маяковского, 20): яйца с икрой, селёдка, рюмка — от 300 ₽"],["20:30","«Залив» на Некрасова: сет из 6 настоек — 1 250 ₽"],["22:00","Redrum (Некрасова, 26): 24 крана крафта, 700–1 200 ₽"],["23:30","Финал — настоечная ILI (Рубинштейна, 27): безлимит настоек 999 ₽"]],"fun":"Кто первым закроет ряд в бинго — тому братья оплачивают такси домой."},{"k":"S_QUEST","n":"Страх и настойки","tag":"адреналин","p":"≈ 3 500 ₽ с брата","vibe":"Сначала испугаться до дрожи, потом отпраздновать, что выжили.","plan":[["18:00","Квест-ужастик «Бессонница» (Тележная, 37А): хоррор с актёрами, рейтинг 10,0, от 5 000 ₽ за команду"],["19:30","Ужин «У Ларисы» или «Маяк»"],["21:30","ILI — безлимит настоек 999 ₽, тосты за выживших"]],"fun":"При брони тихо сказать: «у нас именинник» — пусть Ленару от актёров достанется больше всех."},{"k":"S_PARUSA","n":"Ужин на крыше","tag":"красиво","p":"≈ 5 000 ₽ с брата","vibe":"Праздничный ужин с видом на ночной Питер, потом — по барам Рубинштейна.","plan":[["19:30","«Паруса на крыше»: имениннику −20% — бронировать с пометкой «день рождения», Ленару взять паспорт"],["21:30","При брони спросить про свечу в десерте"],["22:30","Рубинштейна → Пять углов → ILI"]],"fun":"Каждый брат готовит тост-историю про Ленара из детства. Лучший тост не платит за следующий раунд."}],"bingo":["Тост за Ленара от незнакомца","Фото именинника с барменом","Ленар угадывает настойку с закрытыми глазами","Весь бар поёт «С днём рождения»","Страйк в боулинге","Найти в баре ещё одного именинника","История про Ленара из детства","Ленар выигрывает у братьев","Селфи у Пяти углов после полуночи"],"tricks":[["i-star","Корона и лента","Корона и лента «Именинник» из любого магазина мелочей — копейки, а поздравления от барменов почти гарантированы."],["i-id","Паспорт Ленара","Многие места дают имениннику скидку или десерт по паспорту — спрашивать везде, где бронируете."],["i-phone","Видео от родни","Заранее собрать в чате короткие видеопоздравления от семьи и включить за ужином — бесплатно и до слёз."]]}};
+var PH={"H_BROS":["bratya-foto/H_BROS-00.webp"],"K_AERO":["bratya-foto/K_AERO-00.webp","bratya-foto/K_AERO-01.webp","bratya-foto/K_AERO-02.webp"],"K_AMAL":["bratya-foto/K_AMAL-00.webp","bratya-foto/K_AMAL-01.webp","bratya-foto/K_AMAL-02.webp"],"K_BALT":["bratya-foto/K_BALT-00.webp","bratya-foto/K_BALT-01.webp","bratya-foto/K_BALT-02.webp"],"K_BRIT":["bratya-foto/K_BRIT-00.webp","bratya-foto/K_BRIT-01.webp","bratya-foto/K_BRIT-02.webp"],"K_CROIS":["bratya-foto/K_CROIS-00.webp","bratya-foto/K_CROIS-01.webp"],"K_ELTSIN":["bratya-foto/K_ELTSIN-00.webp","bratya-foto/K_ELTSIN-01.webp","bratya-foto/K_ELTSIN-02.webp"],"K_FIJI":["bratya-foto/K_FIJI-00.webp","bratya-foto/K_FIJI-01.webp","bratya-foto/K_FIJI-02.webp"],"K_FISH":["bratya-foto/K_FISH-00.webp","bratya-foto/K_FISH-01.webp","bratya-foto/K_FISH-02.webp"],"K_FISHER":["bratya-foto/K_FISHER-00.webp","bratya-foto/K_FISHER-01.webp","bratya-foto/K_FISHER-02.webp"],"K_FORT11":["bratya-foto/K_FORT11-00.webp","bratya-foto/K_FORT11-01.webp","bratya-foto/K_FORT11-02.webp"],"K_HARRY":["bratya-foto/K_HARRY-00.webp","bratya-foto/K_HARRY-01.webp","bratya-foto/K_HARRY-02.webp"],"K_HMEL":["bratya-foto/K_HMEL-00.webp","bratya-foto/K_HMEL-01.webp","bratya-foto/K_HMEL-02.webp"],"K_KANT":["bratya-foto/K_KANT-00.webp","bratya-foto/K_KANT-01.webp"],"K_KART39":["bratya-foto/K_KART39-02.webp"],"K_KOSMO":["bratya-foto/K_KOSMO-00.webp","bratya-foto/K_KOSMO-01.webp","bratya-foto/K_KOSMO-02.webp"],"K_KRIT":["bratya-foto/K_KRIT-00.webp"],"K_MARZ":["bratya-foto/K_MARZ-00.webp","bratya-foto/K_MARZ-01.webp"],"K_POBEDA":["bratya-foto/K_POBEDA-00.webp","bratya-foto/K_POBEDA-01.webp"],"K_PONART":["bratya-foto/K_PONART-01.webp","bratya-foto/K_PONART-02.webp"],"K_QUAD":["bratya-foto/K_QUAD-00.webp","bratya-foto/K_QUAD-01.webp","bratya-foto/K_QUAD-02.webp"],"K_RYNOK":["bratya-foto/K_RYNOK-00.webp","bratya-foto/K_RYNOK-01.webp","bratya-foto/K_RYNOK-02.webp"],"K_SEA":["bratya-foto/K_SEA-00.webp","bratya-foto/K_SEA-01.webp","bratya-foto/K_SEA-02.webp"],"K_SHTEIN":["bratya-foto/K_SHTEIN-00.webp","bratya-foto/K_SHTEIN-01.webp","bratya-foto/K_SHTEIN-02.webp"],"K_SUB":["bratya-foto/K_SUB-00.webp","bratya-foto/K_SUB-01.webp","bratya-foto/K_SUB-02.webp"],"K_TATYANA":["bratya-foto/K_TATYANA-00.webp"],"K_VR":["bratya-foto/K_VR-00.webp","bratya-foto/K_VR-01.webp","bratya-foto/K_VR-02.webp"],"K_WHEEL":["bratya-foto/K_WHEEL-00.webp","bratya-foto/K_WHEEL-01.webp"],"K_XMAS":["bratya-foto/K_XMAS-00.webp","bratya-foto/K_XMAS-01.webp","bratya-foto/K_XMAS-02.webp"],"K_YUNKART":["bratya-foto/K_YUNKART-00.webp","bratya-foto/K_YUNKART-01.webp"],"K_ZELEN":["bratya-foto/K_ZELEN-00.webp","bratya-foto/K_ZELEN-01.webp","bratya-foto/K_ZELEN-02.webp"],"M_BLANC":["bratya-foto/M_BLANC-00.webp","bratya-foto/M_BLANC-01.webp","bratya-foto/M_BLANC-02.webp"],"M_BUNK":["bratya-foto/M_BUNK-00.webp","bratya-foto/M_BUNK-02.webp"],"M_BURG":["bratya-foto/M_BURG-00.webp","bratya-foto/M_BURG-01.webp"],"M_CRAFT":["bratya-foto/M_CRAFT-00.webp"],"M_DEPO":["bratya-foto/M_DEPO-00.webp"],"M_EVG":["bratya-foto/M_EVG-00.webp","bratya-foto/M_EVG-01.webp"],"M_GUM":["bratya-foto/M_GUM-00.webp","bratya-foto/M_GUM-01.webp","bratya-foto/M_GUM-02.webp"],"M_IZM":["bratya-foto/M_IZM-00.webp","bratya-foto/M_IZM-01.webp"],"M_KUROR":["bratya-foto/M_KUROR-00.webp","bratya-foto/M_KUROR-01.webp"],"M_LEMANS":["bratya-foto/M_LEMANS-00.webp","bratya-foto/M_LEMANS-01.webp","bratya-foto/M_LEMANS-02.webp"],"M_MORYAK":["bratya-foto/M_MORYAK-00.webp","bratya-foto/M_MORYAK-01.webp","bratya-foto/M_MORYAK-02.webp"],"M_NIKOL":["bratya-foto/M_NIKOL-00.webp","bratya-foto/M_NIKOL-01.webp","bratya-foto/M_NIKOL-02.webp"],"M_PANO":["bratya-foto/M_PANO-00.webp"],"M_POKR":["bratya-foto/M_POKR-00.webp","bratya-foto/M_POKR-01.webp","bratya-foto/M_POKR-02.webp"],"M_PYAT":["bratya-foto/M_PYAT-00.webp","bratya-foto/M_PYAT-01.webp","bratya-foto/M_PYAT-02.webp"],"M_QUEST":["bratya-foto/M_QUEST-00.webp"],"M_RYUMKA":["bratya-foto/M_RYUMKA-00.webp"],"M_VTB":["bratya-foto/M_VTB-00.webp"],"M_ZARYAD":["bratya-foto/M_ZARYAD-00.webp","bratya-foto/M_ZARYAD-01.webp"],"M_ZINZ":["bratya-foto/M_ZINZ-00.webp","bratya-foto/M_ZINZ-01.webp","bratya-foto/M_ZINZ-02.webp"],"S_5UGL":["bratya-foto/S_5UGL-00.webp","bratya-foto/S_5UGL-01.webp"],"S_BSC":["bratya-foto/S_BSC-00.webp","bratya-foto/S_BSC-01.webp"],"S_HIPPO":["bratya-foto/S_HIPPO-00.webp"],"S_ILI":["bratya-foto/S_ILI-00.webp"],"S_KILLF":["bratya-foto/S_KILLF-01.webp","bratya-foto/S_KILLF-02.webp"],"S_KONUSH":["bratya-foto/S_KONUSH-00.webp","bratya-foto/S_KONUSH-01.webp"],"S_KRON":["bratya-foto/S_KRON-00.webp"],"S_LAKHTA":["bratya-foto/S_LAKHTA-00.webp","bratya-foto/S_LAKHTA-01.webp"],"S_LARISA":["bratya-foto/S_LARISA-00.webp","bratya-foto/S_LARISA-01.webp"],"S_MAYAK":["bratya-foto/S_MAYAK-00.webp","bratya-foto/S_MAYAK-01.webp"],"S_MAZA":["bratya-foto/S_MAZA-00.webp","bratya-foto/S_MAZA-01.webp","bratya-foto/S_MAZA-02.webp"],"S_NEKR":["bratya-foto/S_NEKR-00.webp","bratya-foto/S_NEKR-01.webp","bratya-foto/S_NEKR-02.webp"],"S_NEVA":["bratya-foto/S_NEVA-00.webp","bratya-foto/S_NEVA-01.webp"],"S_NEWH":["bratya-foto/S_NEWH-00.webp","bratya-foto/S_NEWH-01.webp","bratya-foto/S_NEWH-02.webp"],"S_PARUSA":["bratya-foto/S_PARUSA-00.webp","bratya-foto/S_PARUSA-01.webp"],"S_PYSH":["bratya-foto/S_PYSH-00.webp","bratya-foto/S_PYSH-01.webp"],"S_QUEST":["bratya-foto/S_QUEST-00.webp","bratya-foto/S_QUEST-01.webp"],"S_REDRUM":["bratya-foto/S_REDRUM-00.webp","bratya-foto/S_REDRUM-01.webp"],"S_SEVKAB":["bratya-foto/S_SEVKAB-00.webp","bratya-foto/S_SEVKAB-01.webp"],"S_ZOO":["bratya-foto/S_ZOO-00.webp","bratya-foto/S_ZOO-01.webp","bratya-foto/S_ZOO-02.webp"]};
+var MAPS={"route":{"img":"bratya-foto/maps/route.webp","z":5,"x0":4496.5,"y0":2316.77,"w":915,"h":436},"msk_city":{"img":"bratya-foto/maps/msk_city.webp","z":13,"x0":1267029.33,"y0":656937.1,"w":1136,"h":878},"msk_live":{"img":"bratya-foto/maps/msk_live.webp","z":14,"x0":2535200.45,"y0":1314535.87,"w":746,"h":826},"spb_live":{"img":"bratya-foto/maps/spb_live.webp","z":14,"x0":2450289.1,"y0":1223156.11,"w":746,"h":674},"spb_city":{"img":"bratya-foto/maps/spb_city.webp","z":12,"x0":612106.24,"y0":305428.71,"w":786,"h":859},"kgd_live":{"img":"bratya-foto/maps/kgd_live.webp","z":14,"x0":2335435.07,"y0":1335709.01,"w":1002,"h":724},"kgd_city":{"img":"bratya-foto/maps/kgd_city.webp","z":12,"x0":583678.18,"y0":333771.16,"w":714,"h":594},"kgd_area":{"img":"bratya-foto/maps/kgd_area.webp","z":11,"x0":291038.09,"y0":166238.76,"w":1282,"h":1059}};
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function I(id){return '<svg class="i"><use href="#'+id+'"/></svg>'}
+function pics(k){return (k&&PH[k])||[]}
+function first(k){return pics(k)[0]||''}
+var store={get:function(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+var CITYN={msk:'Москва',kgd:'Калининград',spb:'Питер'}, CITIES=['msk','kgd','spb'];
+var TIER=['бюджет','средне','шикануть'];
+var TONE={live:['#1C8C7E','живём здесь'],top:['#F2643C','советуем'],ok:['#3E7CB1','можно'],no:['#8A8299','не советуем']};
+var WXS={'Москва':'moscow','Калининград':'kaliningrad','Санкт-Петербург':'saint-petersburg'};
+function rub(n){return Math.round(n).toLocaleString('ru-RU')+' ₽'}
+
+/* ---------- слайдеры и лайтбокс ---------- */
+var SL=[];
+function slider(list,cls){
+  if(!list.length)return '<div class="sl '+(cls||'')+'"><div class="empty">фото нет</div></div>';
+  var id=SL.push(list)-1,h='<div class="sl '+(cls||'')+'" data-sl="'+id+'" data-i="0"><div class="fr">';
+  list.forEach(function(s,i){h+='<img '+(i?'loading="lazy" ':'')+'decoding="async" src="'+s+'" alt="">'});
+  h+='</div>';
+  if(list.length>1){h+='<button type="button" class="ar l" aria-label="Назад">'+I('i-left')+'</button><button type="button" class="ar r" aria-label="Вперёд">'+I('i-right')+'</button><div class="dots">';list.forEach(function(_,i){h+='<i'+(i?'':' class="on"')+'></i>'});h+='</div>'}
+  return h+'</div>';
+}
+function slGo(el,d){var n=SL[+el.dataset.sl].length,i=((+el.dataset.i+d)%n+n)%n;el.dataset.i=i;$('.fr',el).style.transform='translateX('+(-100*i)+'%)';$$('.dots i',el).forEach(function(x,j){x.classList.toggle('on',j===i)})}
+function dayPics(keys){var a=[],b=[];keys.forEach(function(k){var p=pics(k);if(p[0])a.push(p[0]);b=b.concat(p.slice(1))});return a.concat(b)}
+var LB={list:[],i:0};
+function openLB(list,i){LB.list=list;LB.i=i;showLB();$('#lb').classList.add('on')}
+function showLB(){$('#lb img').src=LB.list[LB.i];$('#lb .c').textContent=(LB.i+1)+' / '+LB.list.length}
+$('#lb .x').onclick=function(){$('#lb').classList.remove('on')};
+$('#lb .l').onclick=function(e){e.stopPropagation();LB.i=(LB.i-1+LB.list.length)%LB.list.length;showLB()};
+$('#lb .r').onclick=function(e){e.stopPropagation();LB.i=(LB.i+1)%LB.list.length;showLB()};
+$('#lb').onclick=function(e){if(e.target===this)this.classList.remove('on')};
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){$('#lb').classList.remove('on');$('#mapfull').classList.remove('on')}if($('#lb').classList.contains('on')){if(e.key==='ArrowLeft')$('#lb .l').click();if(e.key==='ArrowRight')$('#lb .r').click()}});
+var tx=null;
+document.addEventListener('touchstart',function(e){var s=e.target.closest&&e.target.closest('.sl[data-sl]');tx=s?[s,e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});
+document.addEventListener('touchend',function(e){if(!tx)return;var dx=e.changedTouches[0].clientX-tx[1],dy=e.changedTouches[0].clientY-tx[2];if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))slGo(tx[0],dx<0?1:-1);tx=null},{passive:true});
+
+/* ---------- карты ---------- */
+var EC=0.0818191908426;
+function proj(m,lat,lon){var n=256*Math.pow(2,m.z),x=(lon+180)/360*n,p=lat*Math.PI/180,ym=Math.log(Math.tan(Math.PI/4+p/2)*Math.pow((1-EC*Math.sin(p))/(1+EC*Math.sin(p)),EC/2)),y=(1-ym/Math.PI)/2*n;return [x-m.x0,y-m.y0]}
+function inside(m,xy){return xy[0]>=4&&xy[1]>=4&&xy[0]<=m.w-4&&xy[1]<=m.h-4}
+function pathOf(m,pts){return pts.map(function(p,i){var q=proj(m,p[0],p[1]);return (i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)}).join(' ')}
+function centroid(m,pts){var sx=0,sy=0;pts.forEach(function(p){var q=proj(m,p[0],p[1]);sx+=q[0];sy+=q[1]});return [sx/pts.length,sy/pts.length]}
+var MSPEC=[];
+function mapBox(mid,spec,full){
+  var m=MAPS[mid];if(!m)return '';
+  var sid=MSPEC.push([mid,spec])-1;
+  var h='<div class="mapwrap'+(full?'':' js-fit')+'" style="aspect-ratio:'+m.w+'/'+m.h+(full?';width:'+full+'px':'')+'"><img src="'+m.img+'" alt="Карта" draggable="false"><svg class="ov" viewBox="0 0 '+m.w+' '+m.h+'" preserveAspectRatio="none">'+(spec.svg||'')+'</svg><div class="pins">';
+  (spec.pins||[]).forEach(function(p){
+    var q=p.xy||proj(m,p.ll[0],p.ll[1]);if(!inside(m,q))return;
+    h+='<button type="button" class="pin '+(p.cls||'')+'" style="left:'+(q[0]/m.w*100).toFixed(2)+'%;top:'+(q[1]/m.h*100).toFixed(2)+'%'+(p.color?';color:'+p.color:'')+'"'+(p.go?' data-go="'+p.go+'"':'')+' title="'+esc(p.label||'')+'"><b>'+esc(p.b==null?'':p.b)+'</b>'+(p.label||p.em?'<span>'+esc(p.label||'')+(p.em?'<em>'+esc(p.em)+'</em>':'')+'</span>':'')+'</button>';
+  });
+  h+='</div></div>';
+  if(!full)h+='<div class="mtools"><button type="button" class="mbtn" data-full="'+sid+'">'+I('i-expand')+'Открыть карту крупно</button>'+(spec.tools||'')+'</div>';
+  return h;
+}
+function fitMaps(){$$('.mapwrap.js-fit').forEach(function(el){if(el.offsetWidth)el.classList.toggle('compact',el.offsetWidth<620)})}
+window.addEventListener('resize',fitMaps);
+function openFull(sid){var s=MSPEC[sid],m=MAPS[s[0]],w=Math.round(Math.max(m.w*1.35,Math.min(window.innerWidth-24,m.w*2)));var box=$('#mapfull .inner');box.innerHTML=mapBox(s[0],s[1],w);$('#mapfull').classList.add('on');var f=$('#mapfull');f.scrollLeft=(w-window.innerWidth)/2}
+$('#mapfull .x').onclick=function(){$('#mapfull').classList.remove('on')};
+function line(m,pts,color,w,dash){var d=pathOf(m,pts);return '<path d="'+d+'" fill="none" stroke="#fff" stroke-width="'+(w+4)+'" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/><path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="'+w+'" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"'+(dash?' stroke-dasharray="'+dash+'"':'')+'/>'}
+function mid(m,pts){var a=proj(m,pts[0][0],pts[0][1]),b=proj(m,pts[pts.length-1][0],pts[pts.length-1][1]);if(pts.length>2){return proj(m,pts[1][0],pts[1][1])}return [(a[0]+b[0])/2,(a[1]+b[1])/2]}
+
+/* ---------- шапка ---------- */
+$('#h-eyebrow').textContent=D.trip.dates+' · '+D.trip.route;
+(function(){var w=D.trip.title.split(' ');$('#h-title').innerHTML='<span>'+esc(w[0])+'</span><span class="y">'+esc(w.slice(1).join(' '))+'</span>'})();
+$('#h-hand').textContent=D.trip.hand;
+$('#h-sub').textContent=D.trip.sub;
+$('#stats').innerHTML=D.stats.map(function(s){return '<span class="stat"><svg><use href="#'+s[0]+'"/></svg><b>'+esc(s[1])+'</b>'+esc(s[2])+'</span>'}).join('');
+(function(){var hb=$('#hbg'),bgs=[];D.trip.hero.forEach(function(k){var s=first(k);if(s){var d=document.createElement('div');d.className='hbg';d.style.backgroundImage='url("'+s+'")';hb.appendChild(d);bgs.push(d)}});if(!bgs.length)return;var i=0;bgs[0].classList.add('on');if(bgs.length>1)setInterval(function(){bgs[i].classList.remove('on');i=(i+1)%bgs.length;bgs[i].classList.add('on')},6500)})();
+$('#strip').innerHTML=D.days.map(function(d,i){return '<button class="tile" role="tab" aria-selected="false" data-day="'+i+'"><span class="no">0'+(i+1)+'</span><img src="'+first(d.tile)+'" alt="" loading="lazy"><span class="n">'+esc(d.w)+'</span><span class="t">'+esc(d.t)+'</span><span class="d">'+esc(CITYN[d.city])+'</span></button>'}).join('');
+
+/* ---------- обзорная карта ---------- */
+(function(){
+  var m=MAPS.route,R=D.route,svg='',pins=[];
+  R.legs.forEach(function(l,j){
+    var a=proj(m,R.cities[l.a].ll[0],R.cities[l.a].ll[1]),b=proj(m,R.cities[l.b].ll[0],R.cities[l.b].ll[1]);
+    var mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,dx=b[0]-a[0],dy=b[1]-a[1],len=Math.sqrt(dx*dx+dy*dy);
+    var sgn=l.bend!=null?l.bend:(l.kind==='plane'?(j===0?1:-1):0.35),cx=mx-dy/len*len*0.16*sgn,cy=my+dx/len*len*0.16*sgn;
+    var d='M'+a[0].toFixed(1)+' '+a[1].toFixed(1)+' Q'+cx.toFixed(1)+' '+cy.toFixed(1)+' '+b[0].toFixed(1)+' '+b[1].toFixed(1);
+    var col=l.kind==='plane'?'#3E7CB1':'#F2643C';
+    svg+='<path d="'+d+'" fill="none" stroke="#fff" stroke-width="8" vector-effect="non-scaling-stroke" stroke-linecap="round" opacity=".85"/><path d="'+d+'" fill="none" stroke="'+col+'" stroke-width="4" vector-effect="non-scaling-stroke" stroke-linecap="round"'+(l.kind==='plane'?' stroke-dasharray="2 9"':'')+'/>';
+    pins.push({xy:[(mx+cx)/2,(my+cy)/2],cls:'pt',b:l.kind==='plane'?'✈':'🚆',label:l.t});
+  });
+  R.cities.forEach(function(c){pins.push({ll:c.ll,cls:'city'+(c.side==='l'?' l':'')+(c.side==='b'?' below':''),b:'',label:c.n,em:c.d||''})});
+  $('#routemap').innerHTML=mapBox('route',{svg:svg,pins:pins});
+})();
+
+/* ---------- вкладки ---------- */
+function tab(id,noScroll){
+  $$('.tab').forEach(function(t){t.setAttribute('aria-selected',t.dataset.tab===id?'true':'false')});
+  $$('.panel').forEach(function(p){p.classList.toggle('on',p.id===id)});
+  store.set('bratya-tab',id);
+  setTimeout(fitMaps,0);
+  if(!noScroll){var y=$('.mapsec').getBoundingClientRect().bottom+window.pageYOffset;if(window.pageYOffset>y+5||window.pageYOffset<y-400)window.scrollTo({top:y,behavior:'smooth'})}
+}
+$$('.tab').forEach(function(t){t.onclick=function(){tab(t.dataset.tab)}});
+
+/* ---------- дни ---------- */
+var curDay=0;
+$('#dsel').innerHTML=D.days.map(function(d,i){return '<button aria-pressed="false" data-day="'+i+'"><b>'+esc(d.w)+'</b><span>'+esc(CITYN[d.city])+'</span></button>'}).join('');
+function tmin(s){var p=s.split(':');return +p[0]*60+ +p[1]}
+function deg(t){return (t>0?'+':t<0?'−':'')+Math.abs(t)+'°'}
+function renderDay(i){
+  curDay=i;var d=D.days[i];
+  $$('#dsel button').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.day===i?'true':'false')});
+  $$('#strip .tile').forEach(function(b){b.setAttribute('aria-selected',+b.dataset.day===i?'true':'false')});
+  var a=tmin(d.sun[0]),b=tmin(d.sun[1]),len=b-a;
+  var h='<div class="dtop"><span class="dno">0'+(i+1)+'</span><div><span class="cityb c-'+d.city+'">'+esc(CITYN[d.city])+'</span><div class="phead"><h2>'+esc(d.t)+'</h2><div class="meta">'+esc(d.w)+' · '+esc(d.meta)+'</div></div></div></div>';
+  h+=slider(dayPics(d.ph),'big');
+  h+='<div class="icons">'+d.ic.map(function(c){return '<span class="ic">'+I(c[0])+esc(c[1])+'</span>'}).join('')+'</div>';
+  h+='<div class="wxline"><span class="wxb">'+I('i-snow')+'днём '+deg(d.wx[0])+', ночью '+deg(d.wx[1])+'</span><div class="light"><span>'+d.sun[0]+'</span><div class="bar2"><i style="left:'+(a/14.4).toFixed(1)+'%;width:'+(len/14.4).toFixed(1)+'%"></i></div><span>'+d.sun[1]+'</span></div><span>светло '+Math.floor(len/60)+' ч '+(len%60)+' мин</span><a class="go" href="https://yandex.ru/pogoda/'+(WXS[d.wx[2]]||'')+'" target="_blank" rel="noopener">прогноз →</a></div>';
+  h+='<p class="pline" style="margin-top:14px">'+esc(d.line)+'</p>';
+  h+='<div class="now"><h3>'+I('i-cal')+'План дня</h3><div class="plan">'+d.plan.map(function(r){return '<div><span>'+esc(r[0])+'</span><p>'+esc(r[1])+'</p></div>'}).join('')+'</div></div>';
+  if(d.note)h+='<div class="note">'+esc(d.note)+'</div>';
+  if(d.alt&&d.alt.length)h+='<div class="eyebrow sec">Если хочется по-другому</div><div class="grid g3">'+d.alt.map(function(x){return '<div class="vcard"><h3>'+I('i-star')+esc(x[0])+'</h3><p>'+esc(x[1])+'</p></div>'}).join('')+'</div>';
+  h+='<div class="mtools" style="margin-top:18px"><button type="button" class="mbtn" data-golive="'+d.city+'">'+I('i-home')+'Районы на карте — '+esc(CITYN[d.city])+'</button><button type="button" class="mbtn" data-gofun="'+d.city+'">'+I('i-star')+'Все развлечения</button><button type="button" class="mbtn" data-goeat="'+d.city+'">'+I('i-glass')+'Еда и бары</button>'+(d.bday?'<button type="button" class="mbtn" data-gotab="bday">'+I('i-cake')+'Варианты ДР Ленара</button>':'')+'</div>';
+  var p=D.days[i-1],n=D.days[i+1];
+  h+='<div class="pnav"><button type="button" data-day="'+(i-1)+'"'+(p?'':' disabled')+'>'+I('i-left')+'<span style="flex:1;min-width:0"><small>'+(p?esc(p.w):'')+'</small><b>'+(p?esc(p.t):'Начало')+'</b></span></button><button type="button" data-day="'+(i+1)+'"'+(n?'':' disabled')+' style="text-align:right"><span style="flex:1;min-width:0"><small>'+(n?esc(n.w):'')+'</small><b>'+(n?esc(n.t):'Дома')+'</b></span>'+I('i-right')+'</button></div>';
+  $('#daywrap').innerHTML=h;
+}
+document.addEventListener('click',function(e){
+  var t=e.target;
+  var ar=t.closest('.sl .ar');if(ar){slGo(ar.closest('.sl'),ar.classList.contains('l')?-1:1);return}
+  var im=t.closest('.sl .fr img');if(im){var s=im.closest('.sl');openLB(SL[+s.dataset.sl],+s.dataset.i);return}
+  var dd=t.closest('[data-day]');if(dd&&!dd.disabled){var fromStrip=!!dd.closest('#strip');renderDay(+dd.dataset.day);tab('days',false);if(!fromStrip&&dd.closest('.pnav'))window.scrollTo({top:$('#days').getBoundingClientRect().top+window.pageYOffset-60,behavior:'smooth'});return}
+  var fl=t.closest('[data-full]');if(fl){openFull(+fl.dataset.full);return}
+  var go=t.closest('[data-go]');if(go){$('#mapfull').classList.remove('on');var el=document.getElementById(go.dataset.go);if(el){$$('.ec.hl,.fd.hl').forEach(function(x){x.classList.remove('hl')});el.classList.add('hl');el.scrollIntoView({behavior:'smooth',block:'center'})}$$('.pin.sel').forEach(function(x){x.classList.remove('sel')});go.classList.add('sel');return}
+  var gl=t.closest('[data-golive]');if(gl){liveCity=gl.dataset.golive;renderLive();tab('live');return}
+  var gt=t.closest('[data-gotab]');if(gt){tab(gt.dataset.gotab);return}
+  var gf=t.closest('[data-gofun]');if(gf){funCity=gf.dataset.gofun;renderFun();tab('fun');return}
+  var ge=t.closest('[data-goeat]');if(ge){eatCity=ge.dataset.goeat;renderEat();tab('eat');return}
+});
+
+/* ---------- где жить ---------- */
+var liveCity=store.get('bratya-live2','kgd');if(!D.cities[liveCity])liveCity='kgd';
+function chips(el,cur,cb){$(el).innerHTML=CITIES.map(function(c){return '<button type="button" aria-pressed="'+(c===cur)+'" data-c="'+c+'">'+CITYN[c]+'</button>'}).join('');$$(el+' button').forEach(function(b){b.onclick=function(){cb(b.dataset.c)}})}
+var AVF='ASgBAgECBUSSA8gQ8AeSUqqDD5758AKq3xUCpKwWytuWAwNF6AcVeyJmcm9tIjozMCwidG8iOm51bGx9xpoMFXsiZnJvbSI6MCwidG8iOjE1MDAwfdDmFEQie1widmVyc2lvblwiOjEsXCJ0b3RhbENvdW50XCI6MyxcImFkdWx0c0NvdW50XCI6MyxcImNoaWxkcmVuXCI6W119Ig';
+function avito(city,poly){var la=poly.map(function(p){return p[0]}),lo=poly.map(function(p){return p[1]});var area={searchArea:{latBottom:Math.min.apply(0,la)-0.002,latTop:Math.max.apply(0,la)+0.002,lonLeft:Math.min.apply(0,lo)-0.003,lonRight:Math.max.apply(0,lo)+0.003},zoom:15};return 'https://www.avito.ru/'+city+'/kvartiry/sdam/posutochno/-ASgBAgICAkSSA8gQ8AeSUg?cd=1&f='+AVF+'&map='+encodeURIComponent(btoa(JSON.stringify(area)))+'&s=104&segment=travel'}
+function renderLive(){
+  store.set('bratya-live2',liveCity);chips('#live-city',liveCity,function(c){liveCity=c;renderLive()});
+  var C=D.cities[liveCity],m=MAPS[C.map],svg='',pins=[];
+  C.districts.forEach(function(d){var col=TONE[d.tone][0];svg+='<path d="'+pathOf(m,d.poly)+'Z" fill="'+col+'" fill-opacity="'+(d.tone==='no'?.08:.18)+'" stroke="'+col+'" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round"'+(d.tone==='no'?' stroke-dasharray="7 6"':'')+'/>';pins.push({xy:centroid(m,d.poly),cls:'dist',b:d.id,label:d.n,color:col,go:'dist-'+liveCity+'-'+d.id})});
+  (C.dead||[]).forEach(function(s){svg+=line(m,s.pts,'#8A8299',4,'4 6');pins.push({xy:mid(m,s.pts),cls:'pt stl dead',b:'✕',label:s.n})});
+  (C.streets||[]).forEach(function(s){svg+=line(m,s.pts,'#E5484D',5);pins.push({xy:mid(m,s.pts),cls:'pt stl',b:'🍺',label:s.n})});
+  (C.points||[]).forEach(function(p){pins.push({ll:p.ll,cls:'pt',b:p.ic,label:p.n})});
+  if(C.flat)pins.push({ll:C.flat.ll,cls:'flat',b:'⌂',label:C.flat.n});
+  var h='<p class="pline">'+esc(C.intro)+'</p><div style="margin-top:14px">'+mapBox(C.map,{svg:svg,pins:pins})+'</div>';
+  h+='<div class="legend"><span><i class="sw" style="background:rgba(242,100,60,.25);border:2px solid #F2643C"></i>советуем</span><span><i class="sw" style="background:rgba(62,124,177,.25);border:2px solid #3E7CB1"></i>можно</span>'+(liveCity==='msk'?'<span><i class="sw" style="background:rgba(28,140,126,.25);border:2px solid #1C8C7E"></i>живём здесь</span>':'')+'<span><i class="ln" style="background:#E5484D"></i>барная улица</span>'+(C.dead?'<span><i class="ln" style="background:#8A8299"></i>бары закрыты</span>':'')+'</div>';
+  h+='<div class="cards" style="margin-top:18px">'+C.districts.map(function(d){var t=TONE[d.tone];
+    var link=C.avito&&d.tone!=='no'?'<a class="go" href="'+avito(C.avito.city,d.poly)+'" target="_blank" rel="noopener">Квартиры этого района на Авито →</a>':'';
+    return '<div class="ec" id="dist-'+liveCity+'-'+d.id+'"><span class="num" style="background:'+t[0]+';color:#fff">'+d.id+'</span><div class="badges"><span class="bdg" style="background:'+t[0]+'">'+t[1]+'</span></div>'+slider(pics(d.k))+'<div class="b"><h4>'+esc(d.n)+'</h4><div class="row"><span class="price">'+esc(d.price)+'</span></div><div class="meta2"><span>'+I('i-glass')+esc(d.bars)+'</span></div><div class="pm"><div class="p"><b>+</b><span>'+esc(d.plus)+'</span></div><div class="m"><b>−</b><span>'+esc(d.minus)+'</span></div></div>'+link+'</div></div>'}).join('')+'</div>';
+  if(C.links)h+='<div class="mtools" style="margin-top:16px">'+C.links.map(function(l){return '<a class="mbtn" href="'+l[1]+'" target="_blank" rel="noopener">'+I('i-link')+esc(l[0])+'</a>'}).join('')+'</div>';
+  if(liveCity!=='msk')h+='<div class="note ok">Как выбирать: окна во двор, а не на барную улицу; три отдельных спальных места; этаж и лифт; поздний заезд после самолёта и выезд не раньше 11–12; сразу написать хозяину, что едете смотреть город — многие пишут «не для вечеринок».</div>';
+  $('#livewrap').innerHTML=h;fitMaps();
+}
+
+/* ---------- развлечения ---------- */
+var funCity=store.get('bratya-fun2','msk'),funTier='all';if(!D.fun[funCity])funCity='msk';
+function renderFun(){
+  store.set('bratya-fun2',funCity);chips('#fun-city',funCity,function(c){funCity=c;renderFun()});
+  $('#fun-tier').innerHTML=[['all','все'],['0','бюджет'],['1','средне'],['2','шикануть']].map(function(t){return '<button type="button" aria-pressed="'+(funTier===t[0])+'" data-t="'+t[0]+'">'+t[1]+'</button>'}).join('');
+  $$('#fun-tier button').forEach(function(b){b.onclick=function(){funTier=b.dataset.t;renderFun()}});
+  var C=D.cities[funCity],m=MAPS[C.city_map],list=D.fun[funCity],pins=[],off=[],offp=[];
+  list.forEach(function(f,i){var q=proj(m,f.ll[0],f.ll[1]);if(inside(m,q))pins.push({xy:q,cls:'',b:i+1,label:f.n,go:'fun-'+funCity+'-'+i});else{off.push(f.n);offp.push({ll:f.ll,cls:'',b:i+1,label:f.n,go:'fun-'+funCity+'-'+i})}});
+  if(C.flat)pins.push({ll:C.flat.ll,cls:'flat',b:'⌂',label:C.flat.n});
+  var h=mapBox(C.city_map,{pins:pins});
+  if(off.length&&C.area_map&&MAPS[C.area_map]){(C.area_points||[]).forEach(function(p){offp.push({ll:p.ll,cls:'pt',b:p.ic,label:p.n})});h+='<p class="pline" style="margin:16px 0 8px;font-weight:800">'+esc(C.area_title||'За городом')+'</p>'+mapBox(C.area_map,{pins:offp})}
+  else if(off.length)h+='<p class="pline" style="margin-top:6px;font-size:.88rem">За краем карты: '+esc(off.join(', '))+'.</p>';
+  h+='<div class="cards" style="margin-top:18px">';
+  list.forEach(function(f,i){if(funTier!=='all'&&String(f.tier)!==funTier)return;
+    h+='<div class="ec" id="fun-'+funCity+'-'+i+'"><span class="num">'+(i+1)+'</span><div class="badges">'+(f.top?'<span class="bdg top">наш выбор</span>':'')+'<span class="bdg t'+f.tier+'">'+TIER[f.tier]+'</span></div>'+slider(pics(f.k))+'<div class="b">'+(f.who?'<div class="who">'+esc(f.who)+'</div>':'')+'<h4>'+esc(f.n)+'</h4><div class="row"><span class="price">'+esc(f.p)+'</span></div><div class="meta2"><span>'+I('i-cal')+esc(f.when)+'</span><span>'+I('i-pin')+esc(f.w)+'</span></div><p>'+esc(f.d)+'</p>'+(f.url?'<a class="go" href="'+f.url+'" target="_blank" rel="noopener">Сайт и билеты →</a>':'')+'</div></div>'});
+  h+='</div>';
+  $('#funwrap').innerHTML=h;fitMaps();
+}
+
+/* ---------- еда ---------- */
+var eatCity=store.get('bratya-eat2','msk');if(!D.eat[eatCity])eatCity='msk';
+function renderEat(){
+  store.set('bratya-eat2',eatCity);chips('#eat-city',eatCity,function(c){eatCity=c;renderEat()});
+  var C=D.cities[eatCity],m=MAPS[C.map],list=D.eat[eatCity],svg='',pins=[];
+  (C.streets||[]).forEach(function(s){svg+=line(m,s.pts,'#E5484D',5)});
+  list.forEach(function(f,i){pins.push({ll:f.ll,b:i+1,label:f.n,go:'eat-'+eatCity+'-'+i})});
+  if(C.flat)pins.push({ll:C.flat.ll,cls:'flat',b:'⌂',label:C.flat.n});
+  var h=mapBox(C.map,{svg:svg,pins:pins});
+  h+='<div class="food" style="margin-top:18px">'+list.map(function(f,i){return '<div class="fd" id="eat-'+eatCity+'-'+i+'" style="position:relative"><span class="num" style="position:absolute;left:8px;top:8px;z-index:3;display:grid;place-items:center;min-width:26px;height:26px;border-radius:999px;background:#fff;color:#2A2140;font-weight:900;font-size:.8rem;box-shadow:0 2px 8px rgba(0,0,0,.25)">'+(i+1)+'</span>'+slider(pics(f.k))+'<div class="b"><b>'+esc(f.n)+(f.must?'<span class="must">обязательно</span>':'')+'</b><span class="c">'+esc(f.c)+' · <span class="price" style="font-size:.8rem">'+esc(f.p)+'</span></span><p>'+esc(f.d)+'</p></div></div>'}).join('')+'</div>';
+  $('#eatwrap').innerHTML=h;fitMaps();
+}
+
+/* ---------- ДР Ленара ---------- */
+(function(){var B=D.bday;$('#bday-intro').textContent=B.intro;
+  $('#bday-cards').innerHTML=B.variants.map(function(v,i){return '<div class="ec"><span class="num" style="position:absolute;left:10px;top:10px;z-index:3;display:grid;place-items:center;min-width:28px;height:28px;border-radius:999px;background:#fff;color:#2A2140;font-weight:900;box-shadow:0 2px 8px rgba(0,0,0,.25)">'+(i+1)+'</span><div class="badges"><span class="bdg" style="background:'+(i===0?'var(--acc)':i===4?'#7A4BB3':'#2E8B6E')+'">'+esc(v.tag)+'</span></div>'+slider(pics(v.k))+'<div class="b"><h4>'+esc(v.n)+'</h4><div class="row"><span class="price">'+esc(v.p)+'</span></div><p style="color:var(--muted);font-size:.92rem">'+esc(v.vibe)+'</p><div class="plan">'+v.plan.map(function(r){return '<div><span>'+esc(r[0])+'</span><p>'+esc(r[1])+'</p></div>'}).join('')+'</div><div class="bfun"><b>Фишка:</b> '+esc(v.fun)+'</div></div></div>'}).join('');
+  var st=store.get('bratya-bingo',{});
+  $('#bingo').innerHTML=B.bingo.map(function(b,i){return '<button type="button" aria-pressed="'+(st[i]?'true':'false')+'" data-b="'+i+'">'+esc(b)+'</button>'}).join('');
+  $$('#bingo button').forEach(function(x){x.onclick=function(){var on=x.getAttribute('aria-pressed')!=='true';x.setAttribute('aria-pressed',String(on));st[x.dataset.b]=on?1:0;store.set('bratya-bingo',st)}});
+  $('#bday-tricks').innerHTML=B.tricks.map(function(t){return '<div class="vcard"><h3>'+I(t[0])+esc(t[1])+'</h3><p>'+esc(t[2])+'</p></div>'}).join('');
+})();
+
+/* ---------- дорога ---------- */
+$('#legs').innerHTML=D.legs.map(function(l){return '<div class="leg"><div class="lh"><h3>'+esc(l.n)+' <span style="color:var(--muted);font-size:.9rem">· '+esc(l.date)+'</span></h3><span class="st'+(l.status==='куплено'?' done':'')+'">'+esc(l.status)+'</span></div>'+l.opts.map(function(o){return '<div class="opt'+(o[4]?' best':'')+'"><b>'+esc(o[0])+'</b><span>'+esc(o[1])+'</span><span class="pr">'+esc(o[2])+'</span><span class="nt">'+esc(o[3])+'</span></div>'}).join('')+'</div>'}).join('');
+$('#tips').innerHTML=D.tips.map(function(t){return '<div class="vcard"><h3>'+I(t[0])+esc(t[1])+'</h3><p>'+esc(t[2])+'</p></div>'}).join('');
+(function(){var st=store.get('bratya-check3',{});$('#check').innerHTML=D.check.map(function(c,i){return '<label><input type="checkbox" data-i="'+i+'"'+(st[i]?' checked':'')+'><span>'+esc(c)+'</span></label>'}).join('');$$('#check input').forEach(function(x){x.onchange=function(){st[x.dataset.i]=x.checked?1:0;store.set('bratya-check3',st)}})})();
+
+/* ---------- бюджет ---------- */
+var B=D.budget;
+function preset(i){var p=B.presets[i],f={};p.fun.forEach(function(id){f[id]=1});return {p:i,ch:p.ch.slice(),fun:f,food:p.food,city:B.city}}
+var BS=store.get('bratya-budget5',null);if(!BS||!BS.ch||BS.ch.length!==B.choice.length)BS=preset(1);
+function renderBudget(){
+  $('#presets').innerHTML=B.presets.map(function(p,i){return '<button type="button" aria-pressed="'+(BS.p===i)+'" data-p="'+i+'">'+esc(p.n)+'</button>'}).join('');
+  $$('#presets button').forEach(function(b){b.onclick=function(){BS=preset(+b.dataset.p);renderBudget()}});
+  var h=B.fixed.map(function(f){return '<div class="brow"><span>'+esc(f.n)+'<small>'+esc(f.note)+'</small></span><span class="v">'+rub(f.v)+'</span></div>'}).join('');
+  h+=B.choice.map(function(c,j){return '<div class="brow"><span>'+esc(c.n)+'</span><select data-c="'+j+'">'+c.opts.map(function(o,k){return '<option value="'+k+'"'+(BS.ch[j]===k?' selected':'')+'>'+esc(o[0])+' · '+rub(o[1])+'</option>'}).join('')+'</select></div>'}).join('');
+  $('#bfixed').innerHTML=h;
+  $$('#bfixed select').forEach(function(s){s.onchange=function(){BS.ch[+s.dataset.c]=+s.value;BS.p=-1;calc()}});
+  $('#bfun').innerHTML=B.fun.map(function(f){return '<label><input type="checkbox" data-f="'+f[0]+'"'+(BS.fun[f[0]]?' checked':'')+'><span>'+esc(f[1])+'</span><em>'+rub(f[2])+'</em></label>'}).join('');
+  $$('#bfun input').forEach(function(x){x.onchange=function(){if(x.checked)BS.fun[x.dataset.f]=1;else delete BS.fun[x.dataset.f];BS.p=-1;calc()}});
+  $('#food').value=BS.food;$('#cityr').value=BS.city;
+  $('#food').oninput=function(){BS.food=+this.value;BS.p=-1;calc()};
+  $('#cityr').oninput=function(){BS.city=+this.value;BS.p=-1;calc()};
+  calc();
+}
+function calc(){
+  $$('#presets button').forEach(function(b){b.setAttribute('aria-pressed',String(+b.dataset.p===BS.p))});
+  var road=0,flat=0,fun=0;
+  B.fixed.forEach(function(f){if(f.id.indexOf('flat')>=0)flat+=f.v;else road+=f.v});
+  B.choice.forEach(function(c,j){var v=c.opts[BS.ch[j]][1];if(c.id.indexOf('flat')>=0)flat+=v;else road+=v});
+  B.fun.forEach(function(f){if(BS.fun[f[0]])fun+=f[2]});
+  var food=BS.food*B.days,city=BS.city*B.days,tot=road+flat+fun+food+city;
+  $('#food-v').textContent=rub(BS.food);$('#city-v').textContent=rub(BS.city);
+  var cats=[['Билеты и дорога в аэропорты',road],['Квартиры',flat],['Развлечения',fun],['Еда и бары, '+B.days+' дней',food],['Метро, такси, экспрессы',city]],mx=Math.max.apply(0,cats.map(function(c){return c[1]}));
+  var diff=tot-50000;
+  $('#bsum').innerHTML='<div class="lbl">На одного брата</div><div class="big">'+rub(tot)+'</div><div class="tot3">на троих ≈ '+rub(tot*3)+'</div><div class="bars">'+cats.map(function(c){return '<div class="bar"><span>'+esc(c[0])+'</span><span class="num">'+rub(c[1])+'</span><div class="track"><div class="fill" style="width:'+(c[1]/mx*100).toFixed(1)+'%"></div></div></div>'}).join('')+'</div><div class="vs">'+(diff>0?'Это на <b>'+rub(diff)+'</b> больше 50 тысяч из переписки. Сэкономить: простые квартиры (−2,7 тыс.), без картинга и колеса (−1,6 тыс.), бары через вечер.':'Укладываемся в 50 тысяч из переписки, запас '+rub(-diff)+'.')+'</div>';
+  store.set('bratya-budget5',BS);
+}
+
+/* ---------- старт ---------- */
+renderLive();renderFun();renderEat();renderBudget();
+(function(){var t=new Date(),iso=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0'),k=0;D.days.forEach(function(d,i){if(d.date===iso)k=i});renderDay(k)})();
+var savedTab=store.get('bratya-tab','days');if(savedTab&&$('#'+savedTab))tab(savedTab,true);
+fitMaps();
+})();
+
+</script>
+</body></html>
